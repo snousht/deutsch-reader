@@ -21,6 +21,7 @@ WORDS = (150, 260)
 MAX_NEW = 4
 LONG_SENTENCE = 12
 MAX_NAMES = 4
+MAX_A2_IN_A1 = 5
 
 US_SPELLINGS = re.compile(
     r"\b(colou?rs?|colou?red|centers?|centered|meters?|theaters?|favorites?|traveling|traveled|travelers?|"
@@ -238,9 +239,12 @@ def check_story(story, lexicon, library_dir=LIBRARY_DIR, path=None):
         if lemma_count[k] == 0:
             rep.warn("name '%s' is not used" % k)
 
-    # level A1: no A2 lexicon words
-    if story.get("level") == "A1" and a2_words:
-        rep.fail("A1 story uses A2 lexicon words: %s" % ", ".join(sorted(a2_words)))
+    # level A1: up to MAX_A2_IN_A1 different A2 words (the Goethe A1 list is minimal: wenn, kalt, wieder
+    # are A2 there), listed as a warning; more fails (16 Dec 2026).
+    if story.get("level") == "A1" and len(a2_words) > MAX_A2_IN_A1:
+        rep.fail("A1 story uses %d A2 words (max %d): %s" % (len(a2_words), MAX_A2_IN_A1, ", ".join(sorted(a2_words))))
+    elif story.get("level") == "A1" and a2_words:
+        rep.warn("A1 story uses A2 words: %s" % ", ".join(sorted(a2_words)))
 
     _check_quotes_and_dashes(story, rep)
 

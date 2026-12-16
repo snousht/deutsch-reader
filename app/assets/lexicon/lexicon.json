@@ -1548,7 +1548,7 @@
   "ein": {
    "head": "ein",
    "art": null,
-   "pos": "adj",
+   "pos": "det",
    "plural": null,
    "forms": null,
    "gloss": "a; an; one",
@@ -6988,7 +6988,7 @@
    "plural": null,
    "forms": "ist · war · ist gewesen",
    "gloss": "to be",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "gewesen": {
    "head": "gewesen",
@@ -8950,7 +8950,7 @@
    "plural": "Personen",
    "forms": null,
    "gloss": "person",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "Pferd": {
    "head": "Pferd",
@@ -12811,7 +12811,7 @@
    "plural": null,
    "forms": null,
    "gloss": "first",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "zweite": {
    "head": "zweite",
@@ -12820,7 +12820,7 @@
    "plural": null,
    "forms": null,
    "gloss": "second",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "dritte": {
    "head": "dritte",
@@ -12829,7 +12829,7 @@
    "plural": null,
    "forms": null,
    "gloss": "third",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "vierte": {
    "head": "vierte",
@@ -12838,7 +12838,7 @@
    "plural": null,
    "forms": null,
    "gloss": "fourth",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "zweimal": {
    "head": "zweimal",
@@ -12973,7 +12973,7 @@
    "plural": null,
    "forms": "zieht an · zog an · hat angezogen",
    "gloss": "to put on (clothes)",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "ausziehen": {
    "head": "ausziehen",
@@ -12982,7 +12982,7 @@
    "plural": null,
    "forms": "zieht aus · zog aus · hat ausgezogen",
    "gloss": "to take off; to move out",
-   "cefr": "A2"
+   "cefr": "A1"
   },
   "Kreditkarte": {
    "head": "Kreditkarte",

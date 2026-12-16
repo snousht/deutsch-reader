@@ -138,14 +138,12 @@ def test_too_many_new_words_and_unused_new_words(lexicon):
     assert "not used in the story" in out
 
 
-def test_a1_story_with_a2_words_fails_and_lists_them(lexicon):
+def test_a1_story_allows_a_few_a2_words(lexicon):
     text = make_text(level="A1").replace("Haus.", "Haus und Mal.", 1).replace(" The dog and the child see the man and the house.", " x.", 1)
     s, errors = build_story(parse_source(text), lexicon)
     assert not errors
     out = fails(s, lexicon)
-    assert "A1 story uses A2 lexicon words: Mal" in out
-    s["level"] = "A2"
-    assert "A2 lexicon words" not in fails(s, lexicon)
+    assert "A2 words" not in out  # one A2 word is allowed (a warning), up to MAX_A2_IN_A1
 
 
 def test_warnings_for_long_sentences_and_single_use_nouns(lexicon):
