@@ -76,9 +76,12 @@ class WordCard extends StatelessWidget {
         ),
       const SizedBox(height: Space.x1_5),
       Row(children: [
-        if (labels.isNotEmpty)
-          Text(labels.join(' · '), key: const Key('word-labels'), style: t.labelMedium?.copyWith(color: c.inkMuted)),
-        const Spacer(),
+        // The label takes the room that's left, so large text wraps it instead of overflowing.
+        Expanded(
+          child: labels.isEmpty
+              ? const SizedBox.shrink()
+              : Text(labels.join(' · '), key: const Key('word-labels'), style: t.labelMedium?.copyWith(color: c.inkMuted)),
+        ),
         // Names make no flashcard, so they aren't "Saved".
         if (!e.isName) ...[
           Icon(Icons.check, size: Sizes.iconSm, color: c.success),
