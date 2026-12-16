@@ -33,12 +33,10 @@ Each item below comes from a real fix commit on main.
 3. **Scroll before you tap.** The default test surface is 800x600, and phones are taller and narrower, so anything below the first screen isn't hit-testable. Use `tapVisible` (helpers), or `ensureVisible` or `scrollUntilVisible` first. Lazy lists don't even build far items, so `find` returns nothing until you scroll. (`c73449c`)
 4. **Semantics values have the right type.** A progress indicator's `semanticsValue` must be numeric text (`'40'` or `'40%'`). Words such as "Question 2 of 5" go in `semanticsLabel`. Check what the test reads against what the widget sets. (`ffb7643`)
 5. **Large text doesn't overflow.** Any new button, row or chip: pump it at `largeText` on `phoneSmall` and call `expectNoOverflow`. Rows of fixed-width children overflow first. Prefer `Wrap`, `Flexible` or `Expanded` with ellipsis. (`ffb7643`)
-6. **Fake servers return realistic, distinct data.** Each call returns a new id and new content, as the real server would. A fake that returns the same lesson twice hid a double-save bug, and the real server never does that. Use `FakeServer` and its `call` counter. Check `server.unmatched` is empty, so the app didn't call a route the test didn't expect. Fake JSON must match `docs/SERVER-API.md` field names. (`e42cb77`)
-7. **`pumpAndSettle` only settles finite animations.** A spinner (`CircularProgressIndicator`), a repeating animation or a periodic `Timer` makes it time out. Use `pump()` or `pump(duration)` there. Timers and delayed futures need fake time to pass: `await tester.pump(const Duration(seconds: 1))`. Real file or network I/O never completes in fake async: inject fakes. A test that ends with a pending timer fails with "A Timer is still pending".
-8. **Localisation and script maps cover every new character.** Chinese UI text passed through `uiZh(...)` needs each simplified character that differs in traditional script in `uiTradChars`, and every character in `uiCheckedChars` (`app/lib/core/models/ui_script.dart`). Otherwise `ui_script_test.dart` fails, or the text shows half-converted. A new English string that a test finds by text must match exactly, including punctuation such as `·` and `…`. (`ffb7643`: 们 to 們)
-9. **Asset caching between tests.** Asset loads are cached across tests, and a load started in one test's fake-async zone never completes in the next. Clear the bundle in `setUp(() => rootBundle.clear())` when tests load assets.
-10. **JSON with Chinese text needs `charset=utf-8`.** `http.Response(body, 200)` encodes as Latin-1 and throws on Chinese. Use `jsonResponse(...)` from the helpers.
-11. **Imports.** Import `package:material_ui/material_ui.dart`, not `flutter/material`. Check that every symbol used is imported, and that no import is left unused, since the analyzer flags it.
+6. **`pumpAndSettle` only settles finite animations.** A spinner (`CircularProgressIndicator`), a repeating animation or a periodic `Timer` makes it time out. Use `pump()` or `pump(duration)` there. Timers and delayed futures need fake time to pass: `await tester.pump(const Duration(seconds: 1))`. Real file or network I/O never completes in fake async: inject fakes. A test that ends with a pending timer fails with "A Timer is still pending".
+7. **Asset caching between tests.** Asset loads are cached across tests, and a load started in one test's fake-async zone never completes in the next. Clear the bundle in `setUp(() => rootBundle.clear())` when tests load assets.
+8. **Imports.** Import `package:material_ui/material_ui.dart`, not `flutter/material`. Check that every symbol used is imported, and that no import is left unused, since the analyzer flags it.
+9. **Story text comes from the real assets.** Tests read `assets/library/*.json` and the lexicon with synchronous file reads (`helpers/sample.dart`); after changing the sample story or lexicon, re-check every word the tests find by text.
 
 ## Before every push: the review
 
@@ -55,11 +53,11 @@ Import them with `import 'helpers/helpers.dart';`. Their own tests are in `app/t
 
 | Helper | What it removes |
 |---|---|
-| `pumpScreen(tester, home, prefs:, textScale:, size:, dark:, providers:, settle:)` | Set-up drift: mock preferences, `LearnerStore`, Dongpo theme, phone-sized surface and text scale in one call. Returns the learner store. |
+| `pumpScreen(tester, home, prefs:, textScale:, size:, dark:, providers:, settle:)` | Set-up drift: mock preferences, `LearnerStore`, app theme, phone-sized surface and text scale in one call. Returns the learner store. |
 | `phoneSmall`, `phoneTall`, `largeText` | Testing on the 800x600 default, which no phone has. |
 | `expectNoOverflow(tester)` | Overflows at large text going unnoticed. |
 | `tapVisible(tester, finder)` | Tapping a widget below the fold. It scrolls first, then taps and settles. |
-| `FakeServer({...})` and `jsonResponse(...)` | Fakes that return identical data each call, silently answer unknown routes, or break on Chinese text. |
+| `sampleStory()`, `sampleLexicon()`, `sampleRepo()`, `readAsset(path)` | Asynchronous asset loads that never finish under fake async; fixtures drifting from the shipped story. |
 
 New tests should use them. Existing tests keep their own set-up unless they're being changed anyway.
 

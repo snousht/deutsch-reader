@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "stories": [
+  {
+   "id": "brot-unter-wasser",
+   "title": {
+    "de": "Brot unter Wasser",
+    "en": "Bread under water"
+   },
+   "level": "A2",
+   "tags": [
+    "food",
+    "sea",
+    "history"
+   ],
+   "sentences": 22
+  }
+ ]
+}

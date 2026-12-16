@@ -17,7 +17,7 @@ GitHub Actions has a $5 monthly budget shared with Dongpo. Don't add workflows, 
 
 ## Content
 
-- Story format and lexicon contract: `docs/STORY-FORMAT.md`. The real lexicon is built in C:\dev\deutsch-data; copy its `lexicon.json` to `app/assets/lexicon/` and its A1 deck to `app/assets/flashcards/deck-a1.json`.
+- Story format and lexicon contract: `docs/STORY-FORMAT.md`. The real lexicon is built in C:\dev\deutsch-data; copy its `lexicon.json` to `app/assets/lexicon/` and its decks to `app/assets/flashcards/` (`deck-a2.json` is bundled but not yet used). Never copy its `raw/` folder.
 - Read-aloud: `scripts/make_audio.py app/assets/library/<id>.json` makes `app/assets/audio/<id>.mp3` with edge-tts (German neural voice) and writes the timings into the story.
-- The guide character is one file, `app/assets/guide/guide.png` (3:4 portrait; the avatar is its centre).
+- The guide is a grey cat in a blue hussar uniform: `app/assets/guide/portrait.webp` (600x800) and `avatar.webp` (512x512 face crop), made from `C:\dev\deutsch-data\portrait\portrait-original.jpg`. Its name, Baron von Purbus, lives in one constant, `guideName` in `app/lib/features/guide/guide_avatar.dart`.
 - UI text: British English, typographic quotes and apostrophes, no em dashes. No Chinese anywhere in the app.

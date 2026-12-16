@@ -1,0 +1,1670 @@
+{
+ "schema": 1,
+ "id": "brot-unter-wasser",
+ "version": 1,
+ "title": {
+  "de": "Brot unter Wasser",
+  "en": "Bread under water"
+ },
+ "level": "A2",
+ "tags": [
+  "food",
+  "sea",
+  "history"
+ ],
+ "lex": {
+  "Tom": {
+   "head": "Tom",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Tom, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "London": {
+   "head": "London",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "London",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Kiel": {
+   "head": "Kiel",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Kiel, a port city in north Germany",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Laboe": {
+   "head": "Laboe",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Laboe, a seaside village near Kiel",
+   "cefr": null,
+   "kind": "name"
+  },
+  "U-Boot": {
+   "head": "U-Boot",
+   "art": "das",
+   "pos": "noun",
+   "plural": "U-Boote",
+   "forms": null,
+   "gloss": "submarine",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Fischbrötchen": {
+   "head": "Fischbrötchen",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Fischbrötchen",
+   "forms": null,
+   "gloss": "fish roll: a bread roll filled with fish, sold on the coast",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Boot": {
+   "head": "Boot",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Boote",
+   "forms": null,
+   "gloss": "boat",
+   "cefr": null,
+   "kind": "new"
+  },
+  "innen": {
+   "head": "innen",
+   "pos": "adv",
+   "gloss": "inside",
+   "cefr": null,
+   "art": null,
+   "plural": null,
+   "forms": null,
+   "kind": "new"
+  },
+  "ungefähr": {
+   "head": "ungefähr",
+   "art": null,
+   "pos": "adv",
+   "plural": null,
+   "forms": null,
+   "gloss": "about, roughly",
+   "cefr": null,
+   "kind": "new"
+  },
+  "schauen": {
+   "head": "schauen",
+   "art": null,
+   "pos": "verb",
+   "plural": null,
+   "forms": "schaut · schaute · hat geschaut",
+   "gloss": "to look",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Tom kommt aus London.",
+    "en": "Tom comes from London.",
+    "t": [
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "London",
+      "l": "London"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er ist zum ersten Mal in Kiel.",
+    "en": "He is in Kiel for the first time.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the; zum ersten Mal = for the first time"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ersten",
+      "l": "erste"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mal",
+      "l": "Mal"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kiel",
+      "l": "Kiel"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Kiel liegt am Meer.",
+    "en": "Kiel is by the sea.",
+    "t": [
+     {
+      "w": "Kiel",
+      "l": "Kiel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liegt",
+      "l": "liegen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Meer",
+      "l": "Meer"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Heute fährt Tom mit dem Bus nach Laboe.",
+    "en": "Today Tom takes the bus to Laboe.",
+    "t": [
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bus",
+      "l": "Bus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Laboe",
+      "l": "Laboe"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dort steht ein altes U-Boot am Strand.",
+    "en": "An old submarine stands on the beach there.",
+    "t": [
+     {
+      "w": "Dort",
+      "l": "dort"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "stehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "altes",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "U-Boot",
+      "l": "U-Boot"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Strand",
+      "l": "Strand"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Das U-Boot ist jetzt ein Museum.",
+    "en": "The submarine is a museum now.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "das"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "U-Boot",
+      "l": "U-Boot"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Museum",
+      "l": "Museum"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es ist 67 Meter lang, aber innen ist es sehr eng.",
+    "en": "It is 67 metres long, but inside it is very cramped.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "67"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Meter",
+      "l": "Meter",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lang",
+      "l": "lang"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "innen",
+      "l": "innen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eng",
+      "l": "eng"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Tom geht langsam durch das Boot.",
+    "en": "Tom walks slowly through the boat.",
+    "t": [
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "das"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Boot",
+      "l": "Boot"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er sieht viele Maschinen und kleine Betten.",
+    "en": "He sees lots of machines and small beds.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "viele",
+      "l": "viel",
+      "g": "many, lots of"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Maschinen",
+      "l": "Maschine",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleine",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Betten",
+      "l": "Bett",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Hier haben ungefähr 50 Männer gewohnt.",
+    "en": "About 50 men lived here.",
+    "t": [
+     {
+      "w": "Hier",
+      "l": "hier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "haben",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ungefähr",
+      "l": "ungefähr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "50"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Männer",
+      "l": "Mann",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gewohnt",
+      "l": "wohnen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Dann sieht Tom die Küche.",
+    "en": "Then Tom sees the kitchen.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Küche",
+      "l": "Küche"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie ist so klein wie ein Schrank.",
+    "en": "It is as small as a cupboard.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "so",
+      "l": "so"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "klein",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wie",
+      "l": "wie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schrank",
+      "l": "Schrank"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Eine Frau vom Museum sagt: „Hier hat der Koch jeden Tag für alle gekocht.“",
+    "en": "A woman from the museum says: “The cook cooked for everyone here every day.”",
+    "t": [
+     {
+      "w": "Eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vom",
+      "l": "von",
+      "g": "from the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Museum",
+      "l": "Museum"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Hier",
+      "l": "hier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Koch",
+      "l": "Koch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jeden",
+      "l": "jeder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tag",
+      "l": "Tag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alle",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gekocht",
+      "l": "kochen"
+     },
+     {
+      "w": ".“"
+     }
+    ]
+   },
+   {
+    "de": "„Er hat auch Brot gebacken.“",
+    "en": "“He baked bread too.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brot",
+      "l": "Brot"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gebacken",
+      "l": "backen"
+     },
+     {
+      "w": ".“"
+     }
+    ]
+   },
+   {
+    "de": "Tom kann das nicht glauben.",
+    "en": "Tom can’t believe it.",
+    "t": [
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kann",
+      "l": "können"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "das",
+      "g": "that (here)"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "glauben",
+      "l": "glauben"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Seine Küche in London ist größer, und er kocht nur für sich.",
+    "en": "His kitchen in London is bigger, and he only cooks for himself.",
+    "t": [
+     {
+      "w": "Seine",
+      "l": "sein#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Küche",
+      "l": "Küche"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "London",
+      "l": "London"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "größer",
+      "l": "groß"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kocht",
+      "l": "kochen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nur",
+      "l": "nur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sich",
+      "l": "sich"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Nach dem Museum hat Tom Hunger.",
+    "en": "After the museum, Tom is hungry.",
+    "t": [
+     {
+      "w": "Nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Museum",
+      "l": "Museum"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hunger",
+      "l": "Hunger"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Am Strand kauft er ein Fischbrötchen und einen Kaffee.",
+    "en": "On the beach he buys a fish roll and a coffee.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Strand",
+      "l": "Strand"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kauft",
+      "l": "kaufen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fischbrötchen",
+      "l": "Fischbrötchen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er sitzt in der Sonne und schaut auf das Meer.",
+    "en": "He sits in the sun and looks at the sea.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sitzt",
+      "l": "sitzen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonne",
+      "l": "Sonne"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schaut",
+      "l": "schauen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "das"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Meer",
+      "l": "Meer"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Brötchen ist frisch und warm.",
+    "en": "The roll is fresh and warm.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "das"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brötchen",
+      "l": "Brötchen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "frisch",
+      "l": "frisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "warm",
+      "l": "warm"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Tom denkt an den Koch in der kleinen Küche.",
+    "en": "Tom thinks about the cook in the little kitchen.",
+    "t": [
+     {
+      "w": "Tom",
+      "l": "Tom"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "denkt",
+      "l": "denken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "g": "about; denken an = to think about"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Koch",
+      "l": "Koch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Küche",
+      "l": "Küche"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann schreibt er seiner Mutter: „Am Sonntag koche ich für dich.“",
+    "en": "Then he writes to his mother: “On Sunday I’m cooking for you.”",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schreibt",
+      "l": "schreiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "seiner",
+      "l": "sein#poss",
+      "g": "his (here: to his)"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mutter",
+      "l": "Mutter"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonntag",
+      "l": "Sonntag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "koche",
+      "l": "kochen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dich",
+      "l": "du"
+     },
+     {
+      "w": ".“"
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Woher kommt Tom?",
+   "en": "Where does Tom come from?",
+   "t": [
+    {
+     "w": "Woher",
+     "l": "woher"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kommt",
+     "l": "kommen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Tom",
+     "l": "Tom"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Aus Kiel",
+    "Aus London",
+    "Aus Laboe"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was ist das U-Boot jetzt?",
+   "en": "What is the submarine now?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "ist",
+     "l": "sein"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "das",
+     "l": "das"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "U-Boot",
+     "l": "U-Boot"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "jetzt",
+     "l": "jetzt"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Ein Museum",
+    "Ein Restaurant",
+    "Ein Bus"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Was kauft Tom am Strand?",
+   "en": "What does Tom buy on the beach?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kauft",
+     "l": "kaufen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Tom",
+     "l": "Tom"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Strand",
+     "l": "Strand"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Brot und Wasser",
+    "Ein Fischbrötchen und einen Kaffee",
+    "Einen Kuchen"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/brot-unter-wasser.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    2592
+   ],
+   [
+    2592,
+    5640
+   ],
+   [
+    5640,
+    7800
+   ],
+   [
+    7800,
+    11136
+   ],
+   [
+    11136,
+    14544
+   ],
+   [
+    14544,
+    17808
+   ],
+   [
+    17808,
+    23592
+   ],
+   [
+    23592,
+    26592
+   ],
+   [
+    26592,
+    30096
+   ],
+   [
+    30096,
+    34464
+   ],
+   [
+    34464,
+    36888
+   ],
+   [
+    36888,
+    39816
+   ],
+   [
+    39816,
+    45648
+   ],
+   [
+    45648,
+    48264
+   ],
+   [
+    48264,
+    50760
+   ],
+   [
+    50760,
+    55968
+   ],
+   [
+    55968,
+    58872
+   ],
+   [
+    58872,
+    63024
+   ],
+   [
+    63024,
+    66720
+   ],
+   [
+    66720,
+    69864
+   ],
+   [
+    69864,
+    73536
+   ],
+   [
+    73536,
+    78144
+   ]
+  ]
+ }
+}

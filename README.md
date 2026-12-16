@@ -12,7 +12,7 @@ app/                Flutter app (Android)
   assets/lexicon/     lexicon.json (the word list; docs/STORY-FORMAT.md)
   assets/flashcards/  deck-a1.json (lemma ids)
   assets/audio/       read-aloud mp3 per story, made on the PC (scripts/make_audio.py)
-  assets/guide/       guide.png: the guide character (one file; swap it for the real portrait)
+  assets/guide/       portrait.webp (600x800) and avatar.webp (512x512 face crop): the guide, a cat in a hussar uniform
 docs/               STORY-FORMAT.md, TESTING.md, design system
 scripts/            ci-wait.sh, apk-fetch.sh, make_audio.py
 ```

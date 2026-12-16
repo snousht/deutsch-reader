@@ -1,0 +1,107 @@
+name: Test
+
+# Fast gate for app changes on any branch: analyze + tests, no APK.
+# Flutter can't run on the dev PC (Smart App Control blocks dartvm.exe), so this is where app code
+# is first compiled. Work on a branch (wip/<topic>), push, wait for green, then merge to main.
+#
+# The result is force-pushed to the branch ci-result/<branch with / replaced by -> so any session
+# can read it with plain git (no gh CLI, no API token):
+#   scripts/ci-wait.sh wip/<topic>
+# or by hand:
+#   git fetch origin ci-result/wip-<topic> && git show FETCH_HEAD:RESULT.txt
+#
+# When this passes on a push to main or wip/**, build-apk.yml builds the APK (it doesn't re-test).
+# This workflow only runs when app/** or this file changes, so a push touching only other files
+# (build-apk.yml included) gets no Test result.
+
+on:
+  push:
+    branches-ignore: [apk, "apk-wip/**", "ci-result/**"]
+    paths: ["app/**", ".github/workflows/test.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Start clock
+        run: echo "T_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.0
+          cache: true
+      - name: Get packages
+        id: pub
+        working-directory: app
+        run: |
+          echo "T_PUB=$(date +%s)" >> "$GITHUB_ENV"
+          flutter pub get
+      - name: Analyze
+        id: analyze
+        if: ${{ !cancelled() && steps.pub.outcome == 'success' }}
+        working-directory: app
+        # Infos (style lints) are reported but don't fail the gate; warnings and errors do.
+        run: |
+          echo "T_ANALYZE=$(date +%s)" >> "$GITHUB_ENV"
+          set -o pipefail
+          flutter analyze --no-fatal-infos 2>&1 | tee "$RUNNER_TEMP/analyze.txt"
+      - name: Test
+        id: test
+        # Runs even when analyze fails, so one run reports both.
+        if: ${{ !cancelled() && steps.pub.outcome == 'success' }}
+        working-directory: app
+        run: |
+          echo "T_TEST=$(date +%s)" >> "$GITHUB_ENV"
+          set -o pipefail
+          flutter test --reporter expanded 2>&1 | tee "$RUNNER_TEMP/test.txt"
+      - name: Publish result to ci-result branch
+        if: ${{ !cancelled() }}
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+          PUB: ${{ steps.pub.outcome }}
+          ANALYZE: ${{ steps.analyze.outcome }}
+          TEST: ${{ steps.test.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          end=$(date +%s)
+          out=$(mktemp -d)
+          touch "$RUNNER_TEMP/analyze.txt" "$RUNNER_TEMP/test.txt"
+          cp "$RUNNER_TEMP/analyze.txt" "$RUNNER_TEMP/test.txt" "$out/"
+          # failures.txt: the test log without the passing progress lines, keeping failed ones ([E]),
+          # compile errors and the final summary line.
+          awk '/^[0-9]+:[0-9]+ \+[0-9]+/ { last=$0; if ($0 ~ /\[E\]$/) print; next } { print } END { print last }' \
+            "$out/test.txt" > "$out/failures.txt"
+          if [ "$PUB" = success ] && [ "$ANALYZE" = success ] && [ "$TEST" = success ]; then status=PASS; else status=FAIL; fi
+          since() { if [ -n "${1:-}" ]; then echo $(( ${2:-$end} - $1 ))s; else echo "-"; fi; }
+          {
+            echo "status: $status"
+            echo "commit: $GITHUB_SHA"
+            echo "branch: $GITHUB_REF_NAME"
+            echo "steps: pub $PUB, analyze $ANALYZE, test $TEST"
+            echo "time: total $(since "$T_START"), setup $(since "$T_START" "${T_PUB:-}"), pub $(since "${T_PUB:-}" "${T_ANALYZE:-}"), analyze $(since "${T_ANALYZE:-}" "${T_TEST:-}"), test $(since "${T_TEST:-}")"
+            echo "analyze: $(grep -cE '^ *error ' "$out/analyze.txt") errors, $(grep -cE '^ *warning ' "$out/analyze.txt") warnings, $(grep -cE '^ *info ' "$out/analyze.txt") infos"
+            echo "tests: $(tail -n 1 "$out/failures.txt")"
+            echo "run: $RUN_URL"
+          } > "$out/RESULT.txt"
+          cat "$out/RESULT.txt"
+          safe=$(printf '%s' "$GITHUB_REF_NAME" | tr '/' '-')
+          cd "$out"
+          git init -q -b result
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "$status for ${GITHUB_SHA::7} on $GITHUB_REF_NAME"
+          git push -qf "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "result:refs/heads/ci-result/$safe"
