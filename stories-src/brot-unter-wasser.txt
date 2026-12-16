@@ -1,0 +1,42 @@
+id: brot-unter-wasser
+title: Brot unter Wasser | Bread under water
+level: A2
+tags: food, sea, history
+new: U-Boot = das | U-Boote | submarine
+new: Fischbrötchen = das | Fischbrötchen | fish roll: a bread roll filled with fish, sold on the coast
+new: ungefähr = adv | | about, roughly
+name: Tom = Tom, a name
+name: London = London
+name: Kiel = Kiel, a port city in north Germany
+name: Laboe = Laboe, a seaside village near Kiel
+
+#
+Tom kommt aus London. | Tom comes from London.
+Er ist zum{zu|to the; zum ersten Mal = for the first time} ersten Mal in Kiel. | He is in Kiel for the first time.
+Kiel liegt am Meer. | Kiel is by the sea.
+Heute fährt Tom mit dem Bus nach Laboe. | Today Tom takes the bus to Laboe.
+Dort steht ein altes U-Boot am Strand. | An old submarine stands on the beach there.
+#
+Das U-Boot ist jetzt ein Museum. | The submarine is a museum now.
+Es ist 67 Meter lang, aber es ist sehr eng. | It is 67 metres long, but it is very cramped.
+Tom geht langsam durch das U-Boot. | Tom walks slowly through the submarine.
+Er sieht viele{viel|many, lots of} Maschinen und kleine Betten. | He sees lots of machines and small beds.
+Hier haben ungefähr 50 Männer gewohnt. | About 50 men lived here.
+#
+Dann sieht Tom die Küche. | Then Tom sees the kitchen.
+Sie ist so klein wie ein Schrank. | It is as small as a cupboard.
+Eine Frau vom Museum sagt: „Hier hat der Koch jeden Tag für alle gekocht.“ | A woman from the museum says: “The cook cooked for everyone here every day.”
+„Er hat auch Brot gebacken.“ | “He baked bread too.”
+Tom kann das{das|that (here)} nicht glauben. | Tom can’t believe it.
+Seine Küche in London ist größer, und er kocht nur für sich. | His kitchen in London is bigger, and he only cooks for himself.
+#
+Nach dem Museum hat Tom Hunger. | After the museum, Tom is hungry.
+Am Strand kauft er ein Fischbrötchen und einen Kaffee. | On the beach he buys a fish roll and a coffee.
+Er sitzt in der Sonne und sieht das Meer. | He sits in the sun and watches the sea.
+Das Brötchen ist frisch und warm. | The roll is fresh and warm.
+Tom denkt an{an|about; denken an = to think about} den Koch in der kleinen Küche. | Tom thinks about the cook in the little kitchen.
+Dann schreibt er seiner Mutter: „Am Sonntag koche ich für dich.“ | Then he writes to his mother: “On Sunday I’m cooking for you.”
+
+quiz: Woher kommt Tom? | Where does Tom come from? | Aus Kiel / *Aus London / Aus Laboe
+quiz: Was ist das U-Boot jetzt? | What is the submarine now? | *Ein Museum / Ein Restaurant / Ein Bus
+quiz: Was kauft Tom am Strand? | What does Tom buy on the beach? | Brot und Wasser / *Ein Fischbrötchen und einen Kaffee / Einen Kuchen

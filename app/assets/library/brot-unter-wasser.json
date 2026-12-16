@@ -73,26 +73,6 @@
    "cefr": null,
    "kind": "new"
   },
-  "Boot": {
-   "head": "Boot",
-   "art": "das",
-   "pos": "noun",
-   "plural": "Boote",
-   "forms": null,
-   "gloss": "boat",
-   "cefr": null,
-   "kind": "new"
-  },
-  "innen": {
-   "head": "innen",
-   "pos": "adv",
-   "gloss": "inside",
-   "cefr": null,
-   "art": null,
-   "plural": null,
-   "forms": null,
-   "kind": "new"
-  },
   "ungefähr": {
    "head": "ungefähr",
    "art": null,
@@ -100,16 +80,6 @@
    "plural": null,
    "forms": null,
    "gloss": "about, roughly",
-   "cefr": null,
-   "kind": "new"
-  },
-  "schauen": {
-   "head": "schauen",
-   "art": null,
-   "pos": "verb",
-   "plural": null,
-   "forms": "schaut · schaute · hat geschaut",
-   "gloss": "to look",
    "cefr": null,
    "kind": "new"
   }
@@ -367,7 +337,7 @@
     "t": [
      {
       "w": "Das",
-      "l": "das"
+      "l": "der"
      },
      {
       "w": " "
@@ -410,8 +380,8 @@
     ]
    },
    {
-    "de": "Es ist 67 Meter lang, aber innen ist es sehr eng.",
-    "en": "It is 67 metres long, but inside it is very cramped.",
+    "de": "Es ist 67 Meter lang, aber es ist sehr eng.",
+    "en": "It is 67 metres long, but it is very cramped.",
     "t": [
      {
       "w": "Es",
@@ -459,8 +429,8 @@
       "w": " "
      },
      {
-      "w": "innen",
-      "l": "innen"
+      "w": "es",
+      "l": "es"
      },
      {
       "w": " "
@@ -468,13 +438,6 @@
      {
       "w": "ist",
       "l": "sein"
-     },
-     {
-      "w": " "
-     },
-     {
-      "w": "es",
-      "l": "es"
      },
      {
       "w": " "
@@ -496,8 +459,8 @@
     ]
    },
    {
-    "de": "Tom geht langsam durch das Boot.",
-    "en": "Tom walks slowly through the boat.",
+    "de": "Tom geht langsam durch das U-Boot.",
+    "en": "Tom walks slowly through the submarine.",
     "t": [
      {
       "w": "Tom",
@@ -529,14 +492,14 @@
      },
      {
       "w": "das",
-      "l": "das"
+      "l": "der"
      },
      {
       "w": " "
      },
      {
-      "w": "Boot",
-      "l": "Boot"
+      "w": "U-Boot",
+      "l": "U-Boot"
      },
      {
       "w": "."
@@ -768,7 +731,7 @@
      {
       "w": "vom",
       "l": "von",
-      "g": "from the"
+      "g": "from the, of the"
      },
      {
       "w": " "
@@ -854,7 +817,10 @@
       "l": "kochen"
      },
      {
-      "w": ".“"
+      "w": "."
+     },
+     {
+      "w": "“"
      }
     ]
    },
@@ -898,7 +864,10 @@
       "l": "backen"
      },
      {
-      "w": ".“"
+      "w": "."
+     },
+     {
+      "w": "“"
      }
     ]
    },
@@ -1129,7 +1098,8 @@
      },
      {
       "w": "Fischbrötchen",
-      "l": "Fischbrötchen"
+      "l": "Fischbrötchen",
+      "pl": false
      },
      {
       "w": " "
@@ -1158,8 +1128,8 @@
     ]
    },
    {
-    "de": "Er sitzt in der Sonne und schaut auf das Meer.",
-    "en": "He sits in the sun and looks at the sea.",
+    "de": "Er sitzt in der Sonne und sieht das Meer.",
+    "en": "He sits in the sun and watches the sea.",
     "t": [
      {
       "w": "Er",
@@ -1204,22 +1174,15 @@
       "w": " "
      },
      {
-      "w": "schaut",
-      "l": "schauen"
-     },
-     {
-      "w": " "
-     },
-     {
-      "w": "auf",
-      "l": "auf"
+      "w": "sieht",
+      "l": "sehen"
      },
      {
       "w": " "
      },
      {
       "w": "das",
-      "l": "das"
+      "l": "der"
      },
      {
       "w": " "
@@ -1239,14 +1202,15 @@
     "t": [
      {
       "w": "Das",
-      "l": "das"
+      "l": "der"
      },
      {
       "w": " "
      },
      {
       "w": "Brötchen",
-      "l": "Brötchen"
+      "l": "Brötchen",
+      "pl": false
      },
      {
       "w": " "
@@ -1378,8 +1342,7 @@
      },
      {
       "w": "seiner",
-      "l": "sein#poss",
-      "g": "his (here: to his)"
+      "l": "sein#poss"
      },
      {
       "w": " "
@@ -1438,7 +1401,10 @@
       "l": "du"
      },
      {
-      "w": ".“"
+      "w": "."
+     },
+     {
+      "w": "“"
      }
     ]
    }
@@ -1498,7 +1464,7 @@
     },
     {
      "w": "das",
-     "l": "das"
+     "l": "der"
     },
     {
      "w": " "
@@ -1552,7 +1518,8 @@
     },
     {
      "w": "am",
-     "l": "an"
+     "l": "an",
+     "g": "at the, by the, on the"
     },
     {
      "w": " "
@@ -1603,67 +1570,67 @@
    ],
    [
     17808,
-    23592
+    23160
    ],
    [
-    23592,
-    26592
+    23160,
+    26280
    ],
    [
-    26592,
-    30096
+    26280,
+    29784
    ],
    [
-    30096,
-    34464
+    29784,
+    34152
    ],
    [
-    34464,
-    36888
+    34152,
+    36576
    ],
    [
-    36888,
-    39816
+    36576,
+    39504
    ],
    [
-    39816,
-    45648
+    39504,
+    45336
    ],
    [
-    45648,
-    48264
+    45336,
+    47952
    ],
    [
-    48264,
-    50760
+    47952,
+    50448
    ],
    [
-    50760,
-    55968
+    50448,
+    55656
    ],
    [
-    55968,
-    58872
+    55656,
+    58560
    ],
    [
-    58872,
-    63024
+    58560,
+    62712
    ],
    [
-    63024,
-    66720
+    62712,
+    66024
    ],
    [
-    66720,
-    69864
+    66024,
+    69168
    ],
    [
-    69864,
-    73536
+    69168,
+    72840
    ],
    [
-    73536,
-    78144
+    72840,
+    77448
    ]
   ]
  }
