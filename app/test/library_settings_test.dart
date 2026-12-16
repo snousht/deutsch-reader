@@ -36,12 +36,11 @@ void main() {
           ],
         );
 
-    testWidgets('lists the bundled story with its English title and level stamp', (t) async {
+    testWidgets('lists the bundled stories with English titles and level stamps', (t) async {
       await pumpLibrary(t);
       expect(find.text('Deutsch'), findsOneWidget);
-      expect(find.text('Brot unter Wasser'), findsOneWidget);
-      expect(find.textContaining('Bread under water'), findsWidgets);
-      expect(find.byKey(const ValueKey('cefr-stamp-A2')), findsOneWidget);
+      expect(find.textContaining('Currywurst'), findsWidgets); // first in ORDER.txt; later rows may be off screen
+      expect(find.byKey(const ValueKey('cefr-stamp-A1')), findsWidgets);
       expect(find.byType(FloatingActionButton), findsNothing, reason: 'no story generation');
       expectNoChinese(t);
     });
