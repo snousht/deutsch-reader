@@ -1,0 +1,8 @@
+status: PASS
+commit: 48fb72f436d472f6661ecf5b48c2003870b7651a
+branch: wip/first-stories
+steps: pub success, analyze success, test success
+time: total 71s, setup 23s, pub 0s, analyze 14s, test 34s
+analyze: 0 errors, 0 warnings, 3 infos
+tests: 00:13 +66: All tests passed!
+run: https://github.com/snousht/deutsch-reader/actions/runs/49796799297
