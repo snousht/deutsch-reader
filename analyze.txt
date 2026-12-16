@@ -1,0 +1,7 @@
+Analyzing app...                                                
+
+   info • Angle brackets will be interpreted as HTML. Try using backticks around the content with angle brackets, or try replacing `<` with `&lt;` and `>` with `&gt;` • lib/core/models/story.dart:117:36 • unintended_html_in_doc_comment
+   info • Use a function declaration rather than a variable assignment to bind a function to a name. Try rewriting the closure assignment as a function declaration • lib/features/quiz/quiz_screen.dart:296:11 • prefer_function_declarations_over_variables
+   info • Use a function declaration rather than a variable assignment to bind a function to a name. Try rewriting the closure assignment as a function declaration • lib/features/quiz/quiz_screen.dart:307:11 • prefer_function_declarations_over_variables
+
+3 issues found. (ran in 10.2s)

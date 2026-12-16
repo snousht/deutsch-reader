@@ -1,0 +1,68 @@
+00:00 +0: loading /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart
+00:00 +0: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: library lists the bundled story with its English title and level stamp
+00:00 +1: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: library lists the bundled story with its English title and level stamp
+00:01 +2: /home/runner/work/deutsch-reader/deutsch-reader/app/test/home_shell_test.dart: tapping Flashcards switches tabs and keeps Reading alive; homeTab switches back
+00:01 +3: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: library large text on a small phone: no overflow
+00:01 +4: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: library large text on a small phone: no overflow
+00:01 +5: /home/runner/work/deutsch-reader/deutsch-reader/app/test/home_shell_test.dart: the tab bar is hidden on screens pushed over it
+00:01 +6: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: settings Gender colours is on by default and switches off
+00:01 +7: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: settings Gender colours is on by default and switches off
+00:01 +8: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: settings levels are A1 and A2; no pinyin, script or tone settings
+00:02 +9: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: settings large text on a small phone: no overflow
+00:02 +10: /home/runner/work/deutsch-reader/deutsch-reader/app/test/library_settings_test.dart: settings credits carry the word data attribution
+00:02 +11: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: store a tapped word makes a Story words card with its head, article and forms; names make none
+00:02 +12: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: store cards, answers and sentences survive a reload
+00:02 +13: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: store again comes back sooner than good, good sooner than easy
+00:02 +14: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +15: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +16: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +17: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +18: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +19: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +20: /home/runner/work/deutsch-reader/deutsch-reader/app/test/flashcards_test.dart: screens home lists the A1 and Story words decks
+00:03 +21: /home/runner/work/deutsch-reader/deutsch-reader/app/test/theme_tokens_test.dart: a story noun takes its size from the theme and its gender colour
+00:03 +22: /home/runner/work/deutsch-reader/deutsch-reader/app/test/theme_tokens_test.dart: a story noun takes its size from the theme and its gender colour
+00:04 +23: /home/runner/work/deutsch-reader/deutsch-reader/app/test/theme_tokens_test.dart: a story noun takes its size from the theme and its gender colour
+00:04 +24: /home/runner/work/deutsch-reader/deutsch-reader/app/test/theme_tokens_test.dart: square corners everywhere except the round things (9 Dec 2026)
+00:04 +25: /home/runner/work/deutsch-reader/deutsch-reader/app/test/theme_tokens_test.dart: gold leaf: the agreed five-stop gradient and the seal red
+00:05 +26: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +27: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +28: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +29: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +30: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +31: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +32: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +33: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +34: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +35: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +36: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +37: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +38: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +39: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +40: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +41: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +42: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:05 +43: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +44: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +45: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +46: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +47: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +48: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader shows the German title, English subtitle and story text
+00:06 +49: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader nouns take their gender colour; plurals take the plural colour; verbs stay ink
+00:06 +50: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader with Gender colours off, nouns are ink like every other word
+00:07 +51: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: pumpScreen applies the phone size, text scale and prefs
+00:07 +52: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader tapping a verb opens its card and saves a flashcard with the sentence
+00:07 +53: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls to a button built below the fold
+00:08 +54: /home/runner/work/deutsch-reader/deutsch-reader/app/test/reader_test.dart: reader tapping a name says Name and makes no flashcard
+00:08 +55: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls a lazy list until the item is built
+00:08 +56: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls a lazy list until the item is built
+00:08 +57: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls a lazy list until the item is built
+00:08 +58: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls a lazy list until the item is built
+00:08 +59: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: tapVisible scrolls a lazy list until the item is built
+00:08 +60: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: expectNoOverflow passes for a layout that wraps at large text
+00:08 +61: /home/runner/work/deutsch-reader/deutsch-reader/app/test/helpers_test.dart: expectNoOverflow catches a Row that overflows at large text
+00:09 +62: /home/runner/work/deutsch-reader/deutsch-reader/app/test/quiz_onboarding_progress_test.dart: quiz verdicts are kind at every score
+00:09 +63: /home/runner/work/deutsch-reader/deutsch-reader/app/test/quiz_onboarding_progress_test.dart: quiz: German questions, a word in a question glosses, all right gives Sehr gut
+00:10 +64: /home/runner/work/deutsch-reader/deutsch-reader/app/test/quiz_onboarding_progress_test.dart: onboarding: English levels and interests, then done
+00:11 +65: /home/runner/work/deutsch-reader/deutsch-reader/app/test/quiz_onboarding_progress_test.dart: progress counts A1 coverage and words read, by CEFR level
+00:11 +66: All tests passed!

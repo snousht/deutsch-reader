@@ -1,0 +1,8 @@
+status: PASS
+commit: 2713c608453dfdf8e208826a4942cf5b86bdebee
+branch: wip/story-tools
+steps: pub success, analyze success, test success
+time: total 54s, setup 16s, pub 0s, analyze 11s, test 27s
+analyze: 0 errors, 0 warnings, 3 infos
+tests: 00:11 +66: All tests passed!
+run: https://github.com/snousht/deutsch-reader/actions/runs/49792429600
