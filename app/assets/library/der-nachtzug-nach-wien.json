@@ -1,0 +1,1652 @@
+{
+ "schema": 1,
+ "id": "der-nachtzug-nach-wien",
+ "version": 1,
+ "title": {
+  "de": "Der Nachtzug nach Wien",
+  "en": "The night train to Vienna"
+ },
+ "level": "A2",
+ "tags": [
+  "travel",
+  "trains",
+  "food"
+ ],
+ "lex": {
+  "Clara": {
+   "head": "Clara",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Clara, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Berger": {
+   "head": "Berger",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Herr Berger, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Hamburg": {
+   "head": "Hamburg",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Hamburg",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Wien": {
+   "head": "Wien",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Vienna",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Abteil": {
+   "head": "Abteil",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Abteile",
+   "forms": null,
+   "gloss": "compartment",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Clara sitzt am Abend im Zug.",
+    "en": "Clara is sitting on the train in the evening.",
+    "t": [
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sitzt",
+      "l": "sitzen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abend",
+      "l": "Abend"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Zug fährt von Hamburg nach Wien.",
+    "en": "The train goes from Hamburg to Vienna.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "von",
+      "l": "von"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hamburg",
+      "l": "Hamburg"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wien",
+      "l": "Wien"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er fährt die ganze Nacht.",
+    "en": "It runs all night.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganze",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nacht",
+      "l": "Nacht"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Clara hat ein Bett in einem kleinen Abteil.",
+    "en": "Clara has a bed in a small compartment.",
+    "t": [
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bett",
+      "l": "Bett"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abteil",
+      "l": "Abteil"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Im Abteil gibt es vier Betten.",
+    "en": "There are four beds in the compartment.",
+    "t": [
+     {
+      "w": "Im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abteil",
+      "l": "Abteil"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vier",
+      "l": "vier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Betten",
+      "l": "Bett",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Unter Clara schläft ein alter Mann.",
+    "en": "An old man is sleeping below Clara.",
+    "t": [
+     {
+      "w": "Unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schläft",
+      "l": "schlafen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alter",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mann",
+      "l": "Mann"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er heißt Herr Berger und kommt aus Wien.",
+    "en": "He is called Mr Berger and comes from Vienna.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heißt",
+      "l": "heißen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berger",
+      "l": "Berger"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wien",
+      "l": "Wien"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Clara schläft nicht gut, denn der Zug ist laut.",
+    "en": "Clara doesn’t sleep well, because the train is loud.",
+    "t": [
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schläft",
+      "l": "schlafen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "denn",
+      "l": "denn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "laut",
+      "l": "laut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Am Morgen bringt eine Frau das Frühstück.",
+    "en": "In the morning a woman brings breakfast.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Morgen",
+      "l": "Morgen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bringt",
+      "l": "bringen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frühstück",
+      "l": "Frühstück"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es gibt Brötchen, Butter und Kaffee.",
+    "en": "There are rolls, butter and coffee.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brötchen",
+      "l": "Brötchen",
+      "pl": false
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Butter",
+      "l": "Butter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Frühstück ist klein, aber gut.",
+    "en": "The breakfast is small, but good.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frühstück",
+      "l": "Frühstück"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "klein",
+      "l": "klein"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Clara isst und sieht aus dem Fenster.",
+    "en": "Clara eats and looks out of the window.",
+    "t": [
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fenster",
+      "l": "Fenster",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Kaffee ist heiß und stark.",
+    "en": "The coffee is hot and strong.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heiß",
+      "l": "heiß"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "stark",
+      "l": "stark"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Berger sagt: „Bald sind wir in Wien.“",
+    "en": "Mr Berger says: “We’ll soon be in Vienna.”",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berger",
+      "l": "Berger"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Bald",
+      "l": "bald"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sind",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wir",
+      "l": "wir"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wien",
+      "l": "Wien"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Als Kind habe ich mit meinem Vater oft im Café gesessen.“",
+    "en": "“As a child I often sat in a café with my father.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Als",
+      "l": "als"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kind",
+      "l": "Kind"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "habe",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "meinem",
+      "l": "mein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Vater",
+      "l": "Vater"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "oft",
+      "l": "oft"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Café",
+      "l": "Café"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gesessen",
+      "l": "sitzen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Wir haben immer ein Stück Kuchen geteilt.“",
+    "en": "“We always shared a piece of cake.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Wir",
+      "l": "wir"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "haben",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "immer",
+      "l": "immer"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stück",
+      "l": "Stück"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kuchen",
+      "l": "Kuchen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geteilt",
+      "l": "teilen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Das Café gibt es heute noch.“",
+    "en": "“The café is still there today.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Café",
+      "l": "Café"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Der Zug kommt in Wien an.",
+    "en": "The train arrives in Vienna.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "ankommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wien",
+      "l": "Wien"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Berger schreibt etwas auf ein Stück Papier.",
+    "en": "Mr Berger writes something on a piece of paper.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berger",
+      "l": "Berger"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schreibt",
+      "l": "schreiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "etwas",
+      "l": "etwas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stück",
+      "l": "Stück"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Papier",
+      "l": "Papier"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Hier ist das Café“, sagt er. „Bestellen Sie den Kuchen.“",
+    "en": "“Here’s the café,” he says. “Order the cake.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Hier",
+      "l": "hier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Café",
+      "l": "Café"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Bestellen",
+      "l": "bestellen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sie",
+      "l": "Sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kuchen",
+      "l": "Kuchen",
+      "pl": false
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Dann nimmt er seine Tasche und geht zur Tür.",
+    "en": "Then he picks up his bag and goes to the door.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nimmt",
+      "l": "nehmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "seine",
+      "l": "sein#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tasche",
+      "l": "Tasche"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zur",
+      "l": "zu",
+      "g": "to the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tür",
+      "l": "Tür"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Clara lacht und ruft: „Danke! Ich nehme zwei Stück.“",
+    "en": "Clara laughs and calls out: “Thank you! I’ll have two pieces.”",
+    "t": [
+     {
+      "w": "Clara",
+      "l": "Clara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ruft",
+      "l": "rufen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Danke",
+      "l": "Dank"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nehme",
+      "l": "nehmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwei",
+      "l": "zwei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stück",
+      "l": "Stück"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Woher kommt Herr Berger?",
+   "en": "Where does Mr Berger come from?",
+   "t": [
+    {
+     "w": "Woher",
+     "l": "woher"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kommt",
+     "l": "kommen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Herr",
+     "l": "Herr"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Berger",
+     "l": "Berger"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Aus Hamburg",
+    "Aus Wien",
+    "Aus dem Café"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Warum schläft Clara nicht gut?",
+   "en": "Why doesn’t Clara sleep well?",
+   "t": [
+    {
+     "w": "Warum",
+     "l": "warum"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "schläft",
+     "l": "schlafen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Clara",
+     "l": "Clara"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nicht",
+     "l": "nicht"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "gut",
+     "l": "gut"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Das Bett ist zu klein",
+    "Der Zug ist laut",
+    "Herr Berger spricht"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was soll Clara im Café bestellen?",
+   "en": "What should Clara order in the café?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "soll",
+     "l": "sollen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Clara",
+     "l": "Clara"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "im",
+     "l": "in",
+     "g": "in the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Café",
+     "l": "Café"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "bestellen",
+     "l": "bestellen"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Kaffee",
+    "Brötchen",
+    "Kuchen"
+   ],
+   "a": 2
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/der-nachtzug-nach-wien.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3240
+   ],
+   [
+    3240,
+    6480
+   ],
+   [
+    6480,
+    9024
+   ],
+   [
+    9024,
+    12816
+   ],
+   [
+    12816,
+    15936
+   ],
+   [
+    15936,
+    19176
+   ],
+   [
+    19176,
+    22512
+   ],
+   [
+    22512,
+    26808
+   ],
+   [
+    26808,
+    30432
+   ],
+   [
+    30432,
+    34128
+   ],
+   [
+    34128,
+    37560
+   ],
+   [
+    37560,
+    40800
+   ],
+   [
+    40800,
+    44064
+   ],
+   [
+    44064,
+    47952
+   ],
+   [
+    47952,
+    52584
+   ],
+   [
+    52584,
+    56328
+   ],
+   [
+    56328,
+    59184
+   ],
+   [
+    59184,
+    61992
+   ],
+   [
+    61992,
+    65904
+   ],
+   [
+    65904,
+    71592
+   ],
+   [
+    71592,
+    75024
+   ],
+   [
+    75024,
+    80904
+   ]
+  ]
+ }
+}

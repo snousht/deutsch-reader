@@ -711,8 +711,8 @@
     ]
    },
    {
-    "de": "Eine Frau vom Museum sagt: „Hier hat der Koch jeden Tag für alle gekocht.“",
-    "en": "A woman from the museum says: “The cook cooked for everyone here every day.”",
+    "de": "Eine Frau vom Museum sagt: „Hier hat der Koch für alle gekocht.“",
+    "en": "A woman from the museum says: “The cook cooked for everyone here.”",
     "t": [
      {
       "w": "Eine",
@@ -785,20 +785,6 @@
       "w": " "
      },
      {
-      "w": "jeden",
-      "l": "jeder"
-     },
-     {
-      "w": " "
-     },
-     {
-      "w": "Tag",
-      "l": "Tag"
-     },
-     {
-      "w": " "
-     },
-     {
       "w": "für",
       "l": "für"
      },
@@ -825,29 +811,22 @@
     ]
    },
    {
-    "de": "„Er hat auch Brot gebacken.“",
-    "en": "“He baked bread too.”",
+    "de": "„Aber das Brot war bald nicht mehr frisch.“",
+    "en": "“But the bread was soon no longer fresh.”",
     "t": [
      {
       "w": "„"
      },
      {
-      "w": "Er",
-      "l": "er"
+      "w": "Aber",
+      "l": "aber"
      },
      {
       "w": " "
      },
      {
-      "w": "hat",
-      "l": "haben"
-     },
-     {
-      "w": " "
-     },
-     {
-      "w": "auch",
-      "l": "auch"
+      "w": "das",
+      "l": "der"
      },
      {
       "w": " "
@@ -860,8 +839,36 @@
       "w": " "
      },
      {
-      "w": "gebacken",
-      "l": "backen"
+      "w": "war",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bald",
+      "l": "bald"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mehr",
+      "l": "mehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "frisch",
+      "l": "frisch"
      },
      {
       "w": "."
@@ -1594,10 +1601,10 @@
    ],
    [
     39504,
-    45336
+    44736
    ],
    [
-    45336,
+    44736,
     47952
    ],
    [

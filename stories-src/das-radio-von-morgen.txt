@@ -1,0 +1,43 @@
+id: das-radio-von-morgen
+title: Das Radio von morgen | Tomorrow’s radio
+level: A2
+tags: sci-fi, technology
+new: Schraubenzieher = der | Schraubenzieher | screwdriver
+new: Draht = der | Drähte | wire
+new: Knopf = der | Knöpfe | button, knob
+name: Weber = Mr Weber, a retired man
+name: Kraus = Mrs Kraus, his neighbour
+
+#
+Herr Weber ist Rentner und wohnt allein in einer kleinen Stadt. | Mr Weber is retired and lives alone in a small town.
+Er repariert gern alte Dinge. | He likes repairing old things.
+Auf dem Markt kauft er ein altes Radio für fünf Euro. | At the market he buys an old radio for five euros.
+Zu Hause öffnet er es mit einem Schraubenzieher. | At home he opens it with a screwdriver.
+Im Radio sind viele{viel|many} alte Drähte. | Inside the radio there are lots of old wires.
+Nach zwei Tagen sind die Drähte wieder gut. | After two days the wires are fine again.
+#
+Am Dienstag drückt Herr Weber am Abend auf den Knopf. | On Tuesday evening Mr Weber presses the button.
+Zuerst hört er nur Musik. | At first he only hears music.
+Dann sagt eine Frau: „Guten Abend. Heute ist Mittwoch.“ | Then a woman says: “Good evening. Today is Wednesday.”
+Komisch, denkt Herr Weber. Heute ist doch Dienstag! | Strange, thinks Mr Weber. But today is Tuesday!
+„Das Wetter: Heute hat es ab drei Uhr geregnet.“ | “The weather: today it rained from three o’clock.”
+Er sieht aus dem Fenster, und der Himmel ist ganz klar. | He looks out of the window, and the sky is completely clear.
+#
+Am Mittwoch kommen um drei Uhr die Wolken. | On Wednesday the clouds come at three o’clock.
+Es regnet den ganzen Nachmittag. | It rains all afternoon.
+Herr Weber sitzt am Fenster und denkt{denken|thinks; nachdenken = to think hard} lange nach. | Mr Weber sits at the window and thinks for a long time.
+Er versteht: Das Radio ist immer einen Tag weiter. | He understands: the radio is always one day ahead.
+Er sagt niemandem etwas davon. | He tells nobody about it.
+#
+Frau Kraus wohnt nebenan und hat einen kleinen Hund. | Mrs Kraus lives next door and has a small dog.
+Jetzt hilft Herr Weber ihr jeden Morgen. | Now Mr Weber helps her every morning.
+„Heute keine Wäsche nach draußen, Frau Kraus. Um drei regnet es.“ | “No washing outside today, Mrs Kraus. It’ll rain at three.”
+Sie lacht und fragt: „Woher wissen Sie das?“ | She laughs and asks: “How do you know that?”
+„Ich habe ein altes Radio“, sagt er nur. | “I have an old radio,” is all he says.
+Eines Tages bringt sie ihm einen Kuchen und bleibt zum Kaffee. | One day she brings him a cake and stays for coffee.
+Jetzt kommt sie jeden Sonntag. | Now she comes every Sunday.
+Für Sonntag braucht er kein Radio. Er weiß: Der Tag wird schön. | For Sunday he needs no radio. He knows the day will be lovely.
+
+quiz: Was kauft Herr Weber auf dem Markt? | What does Mr Weber buy at the market? | *Ein altes Radio / Einen Hund / Einen Kuchen
+quiz: Was ist komisch am Radio? | What is strange about the radio? | Es spielt nur Musik / *Es ist immer einen Tag weiter / Es spricht nur mit Herrn Weber
+quiz: Was macht Frau Kraus jetzt jeden Sonntag? | What does Mrs Kraus do every Sunday now? | Sie geht in den Park / *Sie kommt zu Herrn Weber / Sie kauft ein Radio

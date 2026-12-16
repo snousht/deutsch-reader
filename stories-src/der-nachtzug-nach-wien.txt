@@ -1,0 +1,40 @@
+id: der-nachtzug-nach-wien
+title: Der Nachtzug nach Wien | The night train to Vienna
+level: A2
+tags: travel, trains, food
+new: Abteil = das | Abteile | compartment
+name: Clara = Clara, a name
+name: Berger = Herr Berger, a name
+name: Hamburg = Hamburg
+name: Wien = Vienna
+
+#
+Clara sitzt am Abend im Zug. | Clara is sitting on the train in the evening.
+Der Zug fährt von Hamburg nach Wien. | The train goes from Hamburg to Vienna.
+Er fährt die ganze Nacht. | It runs all night.
+Clara hat ein Bett in einem kleinen Abteil. | Clara has a bed in a small compartment.
+Im Abteil gibt es vier Betten. | There are four beds in the compartment.
+#
+Unter Clara schläft ein alter Mann. | An old man is sleeping below Clara.
+Er heißt Herr Berger und kommt aus Wien. | He is called Mr Berger and comes from Vienna.
+Clara schläft nicht gut, denn der Zug ist laut. | Clara doesn’t sleep well, because the train is loud.
+Am Morgen bringt eine Frau das Frühstück. | In the morning a woman brings breakfast.
+Es gibt Brötchen, Butter und Kaffee. | There are rolls, butter and coffee.
+Das Frühstück ist klein, aber gut. | The breakfast is small, but good.
+#
+Clara isst und sieht aus dem Fenster. | Clara eats and looks out of the window.
+Der Kaffee ist heiß und stark. | The coffee is hot and strong.
+Herr Berger sagt: „Bald sind wir in Wien.“ | Mr Berger says: “We’ll soon be in Vienna.”
+„Als Kind habe ich mit meinem Vater oft im Café gesessen.“ | “As a child I often sat in a café with my father.”
+„Wir haben immer ein Stück Kuchen geteilt.“ | “We always shared a piece of cake.”
+„Das Café gibt es heute noch.“ | “The café is still there today.”
+#
+Der Zug kommt{ankommen} in Wien an. | The train arrives in Vienna.
+Herr Berger schreibt etwas auf ein Stück Papier. | Mr Berger writes something on a piece of paper.
+„Hier ist das Café“, sagt er. „Bestellen Sie den Kuchen.“ | “Here’s the café,” he says. “Order the cake.”
+Dann nimmt er seine Tasche und geht zur Tür. | Then he picks up his bag and goes to the door.
+Clara lacht und ruft: „Danke! Ich nehme zwei Stück.“ | Clara laughs and calls out: “Thank you! I’ll have two pieces.”
+
+quiz: Woher kommt Herr Berger? | Where does Mr Berger come from? | Aus Hamburg / *Aus Wien / Aus dem Café
+quiz: Warum schläft Clara nicht gut? | Why doesn’t Clara sleep well? | Das Bett ist zu klein / *Der Zug ist laut / Herr Berger spricht
+quiz: Was soll Clara im Café bestellen? | What should Clara order in the café? | Kaffee / Brötchen / *Kuchen

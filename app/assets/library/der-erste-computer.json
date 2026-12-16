@@ -1,0 +1,1710 @@
+{
+ "schema": 1,
+ "id": "der-erste-computer",
+ "version": 1,
+ "title": {
+  "de": "Der erste Computer",
+  "en": "The first computer"
+ },
+ "level": "A2",
+ "tags": [
+  "technology",
+  "family",
+  "museum"
+ ],
+ "lex": {
+  "Helga": {
+   "head": "Helga",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Helga, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Max": {
+   "head": "Max",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Max, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "München": {
+   "head": "München",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Munich, a city in south Germany",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Tastatur": {
+   "head": "Tastatur",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Tastaturen",
+   "forms": null,
+   "gloss": "keyboard",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Maus": {
+   "head": "Maus",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Mäuse",
+   "forms": null,
+   "gloss": "mouse (computer)",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Helga ist siebzig Jahre alt.",
+    "en": "Helga is seventy years old.",
+    "t": [
+     {
+      "w": "Helga",
+      "l": "Helga"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "siebzig",
+      "l": "siebzig"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Jahre",
+      "l": "Jahr",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alt",
+      "l": "alt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Heute besucht sie mit ihrem Enkel Max ein Museum in München.",
+    "en": "Today she is visiting a museum in Munich with her grandson Max.",
+    "t": [
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "besucht",
+      "l": "besuchen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihrem",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Enkel",
+      "l": "Enkel",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Museum",
+      "l": "Museum"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "München",
+      "l": "München"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Max ist zwölf und liebt alte Maschinen.",
+    "en": "Max is twelve and loves old machines.",
+    "t": [
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwölf",
+      "l": "zwölf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liebt",
+      "l": "lieben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alte",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Maschinen",
+      "l": "Maschine",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Im Museum gibt es Flugzeuge, Autos und Schiffe.",
+    "en": "In the museum there are aeroplanes, cars and ships.",
+    "t": [
+     {
+      "w": "Im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Museum",
+      "l": "Museum"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Flugzeuge",
+      "l": "Flugzeug",
+      "pl": true
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Autos",
+      "l": "Auto",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schiffe",
+      "l": "Schiff",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Max findet alles interessant.",
+    "en": "Max finds everything interesting.",
+    "t": [
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "findet",
+      "l": "finden"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alles",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "interessant",
+      "l": "interessant"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann kommen sie in einen Raum mit alten Computern.",
+    "en": "Then they come into a room with old computers.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommen",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Raum",
+      "l": "Raum"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alten",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computern",
+      "l": "Computer"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Plötzlich bleibt Helga stehen.",
+    "en": "Suddenly Helga stops.",
+    "t": [
+     {
+      "w": "Plötzlich",
+      "l": "plötzlich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bleibt",
+      "l": "bleiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Helga",
+      "l": "Helga"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "stehen",
+      "l": "stehen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Vor ihr steht ein alter, grauer Computer.",
+    "en": "In front of her stands an old, grey computer.",
+    "t": [
+     {
+      "w": "Vor",
+      "l": "vor"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihr",
+      "l": "ihr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "stehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alter",
+      "l": "alt"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "grauer",
+      "l": "grau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "„Den kenne ich“, sagt sie leise.",
+    "en": "“I know that one,” she says quietly.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kenne",
+      "l": "kennen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "leise",
+      "l": "leise"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Früher habe ich im Büro an so einem Computer gearbeitet.“",
+    "en": "“I used to work on a computer like that in the office.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Früher",
+      "l": "früher"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "habe",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Büro",
+      "l": "Büro"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "so",
+      "l": "so"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gearbeitet",
+      "l": "arbeiten"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Max lacht: „Wirklich? Der ist doch so alt!“",
+    "en": "Max laughs: “Really? But it’s so old!”",
+    "t": [
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Wirklich",
+      "l": "wirklich"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "doch",
+      "l": "doch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "so",
+      "l": "so"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alt",
+      "l": "alt"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Er hatte keine Maus“, sagt Helga.",
+    "en": "“It didn’t have a mouse,” says Helga.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hatte",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "keine",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Maus",
+      "l": "Maus"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Helga",
+      "l": "Helga"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Keine Maus? Wie geht das denn?“, fragt Max.",
+    "en": "“No mouse? How does that work?” asks Max.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Keine",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Maus",
+      "l": "Maus"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wie",
+      "l": "wie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "denn",
+      "l": "denn"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Wir haben nur mit der Tastatur gearbeitet.“",
+    "en": "“We only worked with the keyboard.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Wir",
+      "l": "wir"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "haben",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nur",
+      "l": "nur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tastatur",
+      "l": "Tastatur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gearbeitet",
+      "l": "arbeiten"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Max liest das Schild neben dem Computer.",
+    "en": "Max reads the sign next to the computer.",
+    "t": [
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liest",
+      "l": "lesen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schild",
+      "l": "Schild"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neben",
+      "l": "neben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Mein Handy kann viel mehr als dieser Computer“, sagt er.",
+    "en": "“My phone can do much more than this computer,” he says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Mein",
+      "l": "mein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Handy",
+      "l": "Handy"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kann",
+      "l": "können"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "viel",
+      "l": "viel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mehr",
+      "l": "mehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "als",
+      "l": "als"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dieser",
+      "l": "dies"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Helga sieht die Tastatur lange an.",
+    "en": "Helga looks at the keyboard for a long time.",
+    "t": [
+     {
+      "w": "Helga",
+      "l": "Helga"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "ansehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tastatur",
+      "l": "Tastatur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lange",
+      "l": "lange"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Damals war das etwas ganz Neues“, sagt sie.",
+    "en": "“Back then it was something completely new,” she says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Damals",
+      "l": "damals"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "war",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "etwas",
+      "l": "etwas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganz",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Neues",
+      "l": "neu"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Max macht ein Foto von Oma und dem Computer.",
+    "en": "Max takes a photo of Grandma and the computer.",
+    "t": [
+     {
+      "w": "Max",
+      "l": "Max"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Foto",
+      "l": "Foto"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "von",
+      "l": "von"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oma",
+      "l": "Oma"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann fragt er: „Erzählst du mir mehr von deiner Arbeit?“",
+    "en": "Then he asks: “Will you tell me more about your work?”",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Erzählst",
+      "l": "erzählen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "du",
+      "l": "du"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mir",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mehr",
+      "l": "mehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "von",
+      "l": "von"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "deiner",
+      "l": "dein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Arbeit",
+      "l": "Arbeit"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Helga ist glücklich.",
+    "en": "Helga is happy.",
+    "t": [
+     {
+      "w": "Helga",
+      "l": "Helga"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "glücklich",
+      "l": "glücklich"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie gehen zusammen ins Café, und sie erzählt den ganzen Nachmittag.",
+    "en": "They go to the café together, and she talks all afternoon.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gehen",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zusammen",
+      "l": "zusammen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ins",
+      "l": "in",
+      "g": "into the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Café",
+      "l": "Café"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "erzählt",
+      "l": "erzählen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganzen",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nachmittag",
+      "l": "Nachmittag"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Wo hat Helga früher gearbeitet?",
+   "en": "Where did Helga use to work?",
+   "t": [
+    {
+     "w": "Wo",
+     "l": "wo"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "hat",
+     "l": "haben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Helga",
+     "l": "Helga"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "früher",
+     "l": "früher"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "gearbeitet",
+     "l": "arbeiten"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Im Museum",
+    "Im Büro",
+    "Im Café"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was hatte Helgas Computer nicht?",
+   "en": "What did Helga’s computer not have?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "hatte",
+     "l": "haben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Helgas",
+     "l": "Helga"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Computer",
+     "l": "Computer",
+     "pl": false
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nicht",
+     "l": "nicht"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Eine Tastatur",
+    "Eine Maus",
+    "Eine Uhr"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was möchte Max am Ende wissen?",
+   "en": "What does Max want to know at the end?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "möchte",
+     "l": "mögen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Max",
+     "l": "Max"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Ende",
+     "l": "Ende"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "wissen",
+     "l": "wissen"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Mehr über ihre Arbeit",
+    "Wo das Café ist",
+    "Wie alt der Computer ist"
+   ],
+   "a": 0
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/der-erste-computer.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3048
+   ],
+   [
+    3048,
+    7776
+   ],
+   [
+    7776,
+    11352
+   ],
+   [
+    11352,
+    15864
+   ],
+   [
+    15864,
+    18960
+   ],
+   [
+    18960,
+    23136
+   ],
+   [
+    23136,
+    26088
+   ],
+   [
+    26088,
+    30216
+   ],
+   [
+    30216,
+    33312
+   ],
+   [
+    33312,
+    38256
+   ],
+   [
+    38256,
+    43344
+   ],
+   [
+    43344,
+    46752
+   ],
+   [
+    46752,
+    51672
+   ],
+   [
+    51672,
+    55128
+   ],
+   [
+    55128,
+    58560
+   ],
+   [
+    58560,
+    63264
+   ],
+   [
+    63264,
+    66360
+   ],
+   [
+    66360,
+    70488
+   ],
+   [
+    70488,
+    74640
+   ],
+   [
+    74640,
+    79056
+   ],
+   [
+    79056,
+    81384
+   ],
+   [
+    81384,
+    86616
+   ]
+  ]
+ }
+}

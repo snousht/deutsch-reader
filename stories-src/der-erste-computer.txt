@@ -1,0 +1,40 @@
+id: der-erste-computer
+title: Der erste Computer | The first computer
+level: A2
+tags: technology, family, museum
+new: Tastatur = die | Tastaturen | keyboard
+new: Maus = die | Mäuse | mouse (computer)
+name: Helga = Helga, a name
+name: Max = Max, a name
+name: München = Munich, a city in south Germany
+
+#
+Helga ist siebzig Jahre alt. | Helga is seventy years old.
+Heute besucht sie mit ihrem Enkel Max ein Museum in München. | Today she is visiting a museum in Munich with her grandson Max.
+Max ist zwölf und liebt alte Maschinen. | Max is twelve and loves old machines.
+Im Museum gibt es Flugzeuge, Autos und Schiffe. | In the museum there are aeroplanes, cars and ships.
+#
+Max findet alles interessant. | Max finds everything interesting.
+Dann kommen sie in einen Raum mit alten Computern. | Then they come into a room with old computers.
+Plötzlich bleibt Helga stehen. | Suddenly Helga stops.
+Vor ihr steht ein alter, grauer Computer. | In front of her stands an old, grey computer.
+#
+„Den kenne ich“, sagt sie leise. | “I know that one,” she says quietly.
+„Früher habe ich im Büro an so einem Computer gearbeitet.“ | “I used to work on a computer like that in the office.”
+Max lacht: „Wirklich? Der ist doch so alt!“ | Max laughs: “Really? But it’s so old!”
+„Er hatte keine Maus“, sagt Helga. | “It didn’t have a mouse,” says Helga.
+„Keine Maus? Wie geht das denn?“, fragt Max. | “No mouse? How does that work?” asks Max.
+„Wir haben nur mit der Tastatur gearbeitet.“ | “We only worked with the keyboard.”
+Max liest das Schild neben dem Computer. | Max reads the sign next to the computer.
+„Mein Handy kann viel mehr als dieser{dies} Computer“, sagt er. | “My phone can do much more than this computer,” he says.
+#
+Helga sieht{ansehen} die Tastatur lange an. | Helga looks at the keyboard for a long time.
+„Damals war das etwas ganz Neues“, sagt sie. | “Back then it was something completely new,” she says.
+Max macht ein Foto von Oma und dem Computer. | Max takes a photo of Grandma and the computer.
+Dann fragt er: „Erzählst du mir mehr von deiner Arbeit?“ | Then he asks: “Will you tell me more about your work?”
+Helga ist glücklich. | Helga is happy.
+Sie gehen zusammen ins Café, und sie erzählt den ganzen Nachmittag. | They go to the café together, and she talks all afternoon.
+
+quiz: Wo hat Helga früher gearbeitet? | Where did Helga use to work? | Im Museum / *Im Büro / Im Café
+quiz: Was hatte Helgas Computer nicht? | What did Helga’s computer not have? | Eine Tastatur / *Eine Maus / Eine Uhr
+quiz: Was möchte Max am Ende wissen? | What does Max want to know at the end? | *Mehr über ihre Arbeit / Wo das Café ist / Wie alt der Computer ist

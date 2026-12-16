@@ -2,6 +2,62 @@
  "schema": 1,
  "stories": [
   {
+   "id": "currywurst",
+   "title": {
+    "de": "Currywurst",
+    "en": "Currywurst"
+   },
+   "level": "A1",
+   "tags": [
+    "food",
+    "Berlin",
+    "history"
+   ],
+   "sentences": 25
+  },
+  {
+   "id": "die-brezel",
+   "title": {
+    "de": "Die Brezel",
+    "en": "The pretzel"
+   },
+   "level": "A1",
+   "tags": [
+    "food",
+    "Bavaria",
+    "work"
+   ],
+   "sentences": 24
+  },
+  {
+   "id": "der-roboter-kellner",
+   "title": {
+    "de": "Der Roboter-Kellner",
+    "en": "The robot waiter"
+   },
+   "level": "A1",
+   "tags": [
+    "technology",
+    "food",
+    "restaurant"
+   ],
+   "sentences": 25
+  },
+  {
+   "id": "essen-im-all",
+   "title": {
+    "de": "Essen im All",
+    "en": "Food in space"
+   },
+   "level": "A1",
+   "tags": [
+    "space",
+    "food",
+    "technology"
+   ],
+   "sentences": 23
+  },
+  {
    "id": "brot-unter-wasser",
    "title": {
     "de": "Brot unter Wasser",
@@ -14,6 +70,75 @@
     "history"
    ],
    "sentences": 22
+  },
+  {
+   "id": "die-nachtfaehre",
+   "title": {
+    "de": "Die Nachtfähre",
+    "en": "The night ferry"
+   },
+   "level": "A2",
+   "tags": [
+    "travel",
+    "sea",
+    "food"
+   ],
+   "sentences": 24
+  },
+  {
+   "id": "der-nachtzug-nach-wien",
+   "title": {
+    "de": "Der Nachtzug nach Wien",
+    "en": "The night train to Vienna"
+   },
+   "level": "A2",
+   "tags": [
+    "travel",
+    "trains",
+    "food"
+   ],
+   "sentences": 22
+  },
+  {
+   "id": "der-erste-computer",
+   "title": {
+    "de": "Der erste Computer",
+    "en": "The first computer"
+   },
+   "level": "A2",
+   "tags": [
+    "technology",
+    "family",
+    "museum"
+   ],
+   "sentences": 22
+  },
+  {
+   "id": "unter-dem-eis",
+   "title": {
+    "de": "Unter dem Eis",
+    "en": "Under the ice"
+   },
+   "level": "A2",
+   "tags": [
+    "science",
+    "sea",
+    "animals"
+   ],
+   "sentences": 24
+  },
+  {
+   "id": "das-radio-von-morgen",
+   "title": {
+    "de": "Das Radio von morgen",
+    "en": "Tomorrow’s radio"
+   },
+   "level": "A2",
+   "tags": [
+    "sci-fi",
+    "technology"
+   ],
+   "sentences": 25
   }
  ]
 }

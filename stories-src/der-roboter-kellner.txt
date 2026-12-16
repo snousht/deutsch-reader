@@ -1,0 +1,42 @@
+id: der-roboter-kellner
+title: Der Roboter-Kellner | The robot waiter
+level: A1
+tags: technology, food, restaurant
+new: Roboter = der | Roboter | robot
+new: Tablett = das | Tabletts | tray
+name: Brandt = Brandt, a surname
+name: Jonas = Jonas, a waiter
+
+#
+Herr Brandt ist alt und wohnt allein. | Mr Brandt is old and lives alone.
+Jeden Mittwoch isst er in einem kleinen Restaurant. | Every Wednesday he eats in a small restaurant.
+Heute kommt er um zwölf Uhr. | Today he arrives at twelve o’clock.
+Im Restaurant arbeitet jetzt ein Roboter. | A robot works in the restaurant now.
+Er bringt das Essen zu den Gästen. | It brings the food to the guests.
+#
+Der Roboter ist klein und hat drei Tabletts. | The robot is small and has three trays.
+Er fährt langsam durch das Restaurant und kennt alle Tische. | It drives slowly through the restaurant and knows every table.
+Wenn ein Gast vor ihm steht, wartet er. | When a guest is standing in front of it, it waits.
+Jonas ist Kellner. | Jonas is a waiter.
+Er gibt dem Roboter die Nummer vom Tisch. | He gives the robot the table number.
+Dann fährt der Roboter zum Tisch. | Then the robot drives to the table.
+#
+Herr Brandt bestellt einen Salat. | Mr Brandt orders a salad.
+Er bestellt immer Salat. | He always orders salad.
+Nach fünf Minuten kommt der Roboter. | After five minutes the robot comes.
+Aber auf dem Tablett ist Fisch mit Kartoffeln. | But on the tray there is fish with potatoes.
+„Ich habe einen Salat bestellt“, sagt Herr Brandt. | “I ordered a salad,” says Mr Brandt.
+Jonas kommt schnell. | Jonas comes quickly.
+„Entschuldigung! Der Roboter hat einen Fehler gemacht.“ | “Sorry! The robot has made a mistake.”
+#
+Herr Brandt sieht{ansehen} den Fisch an. Der Fisch riecht gut. | Mr Brandt looks at the fish. The fish smells good.
+„Moment“, sagt er. „Heute esse ich den Fisch.“ | “Wait a moment,” he says. “Today I’ll have the fish.”
+Der Fisch ist sehr gut. | The fish is very good.
+„Meine{mein} Frau hat oft Fisch gekocht“, sagt er leise. | “My wife often used to cook fish,” he says quietly.
+Jonas fragt: „Und nächsten Mittwoch? Salat?“ | Jonas asks: “And next Wednesday? Salad?”
+„Nein, Fisch, bitte“, sagt Herr Brandt. | “No, fish, please,” says Mr Brandt.
+Dann sieht{ansehen} er den Roboter an und sagt: „Danke.“ | Then he looks at the robot and says: “Thank you.”
+
+quiz: Was bestellt Herr Brandt immer? | What does Mr Brandt always order? | *Einen Salat / Fisch / Kartoffeln
+quiz: Was bringt der Roboter? | What does the robot bring? | Einen Salat / *Fisch mit Kartoffeln / Einen Kaffee
+quiz: Was möchte Herr Brandt nächsten Mittwoch essen? | What does Mr Brandt want to eat next Wednesday? | Salat / *Fisch / Nichts

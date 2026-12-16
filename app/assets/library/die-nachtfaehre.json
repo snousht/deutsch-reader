@@ -1,0 +1,1801 @@
+{
+ "schema": 1,
+ "id": "die-nachtfaehre",
+ "version": 1,
+ "title": {
+  "de": "Die Nachtfähre",
+  "en": "The night ferry"
+ },
+ "level": "A2",
+ "tags": [
+  "travel",
+  "sea",
+  "food"
+ ],
+ "lex": {
+  "Lena": {
+   "head": "Lena",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Lena, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Per": {
+   "head": "Per",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Per, a Norwegian name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Kiel": {
+   "head": "Kiel",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Kiel, a port city in north Germany",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Oslo": {
+   "head": "Oslo",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Oslo, the capital of Norway",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Fähre": {
+   "head": "Fähre",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Fähren",
+   "forms": null,
+   "gloss": "ferry",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Buffet": {
+   "head": "Buffet",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Buffets",
+   "forms": null,
+   "gloss": "buffet",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Kabine": {
+   "head": "Kabine",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Kabinen",
+   "forms": null,
+   "gloss": "cabin",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Lena fährt heute von Kiel nach Oslo.",
+    "en": "Lena is travelling from Kiel to Oslo today.",
+    "t": [
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "von",
+      "l": "von"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kiel",
+      "l": "Kiel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oslo",
+      "l": "Oslo"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie macht dort eine Woche Urlaub.",
+    "en": "She is spending a week’s holiday there.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dort",
+      "l": "dort"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Woche",
+      "l": "Woche"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Urlaub",
+      "l": "Urlaub"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie nimmt die Fähre.",
+    "en": "She is taking the ferry.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nimmt",
+      "l": "nehmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fähre",
+      "l": "Fähre"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Schiff fährt am Nachmittag ab und kommt morgens in Oslo an.",
+    "en": "The ship leaves in the afternoon and arrives in Oslo in the morning.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schiff",
+      "l": "Schiff"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "abfahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nachmittag",
+      "l": "Nachmittag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ab",
+      "l": "ab"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "ankommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "morgens",
+      "l": "morgens"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oslo",
+      "l": "Oslo"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lena hat eine kleine Kabine.",
+    "en": "Lena has a small cabin.",
+    "t": [
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleine",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kabine",
+      "l": "Kabine"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Kabine ist eng, aber sauber.",
+    "en": "The cabin is cramped, but clean.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kabine",
+      "l": "Kabine"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eng",
+      "l": "eng"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sauber",
+      "l": "sauber"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Um sieben Uhr hat Lena Hunger, und sie geht zum Buffet.",
+    "en": "At seven o’clock Lena is hungry, and she goes to the buffet.",
+    "t": [
+     {
+      "w": "Um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieben",
+      "l": "sieben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hunger",
+      "l": "Hunger"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Buffet",
+      "l": "Buffet"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es gibt Fisch, Brot, Salat und Kartoffeln.",
+    "en": "There is fish, bread, salad and potatoes.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brot",
+      "l": "Brot"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Salat",
+      "l": "Salat"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kartoffeln",
+      "l": "Kartoffel",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lena nimmt Fisch und Kartoffeln.",
+    "en": "Lena takes fish and potatoes.",
+    "t": [
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nimmt",
+      "l": "nehmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kartoffeln",
+      "l": "Kartoffel",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Neben ihr sitzt ein alter Mann.",
+    "en": "An old man is sitting next to her.",
+    "t": [
+     {
+      "w": "Neben",
+      "l": "neben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihr",
+      "l": "ihr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sitzt",
+      "l": "sitzen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alter",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mann",
+      "l": "Mann"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er heißt Per und wohnt in Oslo.",
+    "en": "His name is Per and he lives in Oslo.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heißt",
+      "l": "heißen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Per",
+      "l": "Per"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wohnt",
+      "l": "wohnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oslo",
+      "l": "Oslo"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Ich fahre oft mit der Fähre nach Hause“, sagt er.",
+    "en": "“I often take the ferry home,” he says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fahre",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "oft",
+      "l": "oft"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fähre",
+      "l": "Fähre"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hause",
+      "l": "Haus"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lena sagt: „Ich war noch nie in Oslo.“",
+    "en": "Lena says: “I’ve never been to Oslo.”",
+    "t": [
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "war",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nie",
+      "l": "nie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oslo",
+      "l": "Oslo"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Nach dem Essen geht Lena in ihre Kabine.",
+    "en": "After dinner Lena goes to her cabin.",
+    "t": [
+     {
+      "w": "Nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Essen",
+      "l": "Essen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihre",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kabine",
+      "l": "Kabine"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Schiff fährt ruhig durch die Nacht.",
+    "en": "The ship sails calmly through the night.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schiff",
+      "l": "Schiff"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ruhig",
+      "l": "ruhig"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nacht",
+      "l": "Nacht"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie liegt im Bett und hört das Meer.",
+    "en": "She lies in bed and listens to the sea.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liegt",
+      "l": "liegen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bett",
+      "l": "Bett"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hört",
+      "l": "hören"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Meer",
+      "l": "Meer"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Bald schläft sie ein.",
+    "en": "Soon she falls asleep.",
+    "t": [
+     {
+      "w": "Bald",
+      "l": "bald"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schläft",
+      "l": "schlafen",
+      "g": "falls asleep; einschlafen = to fall asleep"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Morgen steht Lena früh auf und geht nach draußen.",
+    "en": "In the morning Lena gets up early and goes outside.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Morgen",
+      "l": "Morgen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "aufstehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "früh",
+      "l": "früh"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "draußen",
+      "l": "draußen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Per steht schon dort, mit zwei Tassen Kaffee.",
+    "en": "Per is already standing there, with two cups of coffee.",
+    "t": [
+     {
+      "w": "Per",
+      "l": "Per"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "stehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schon",
+      "l": "schon"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dort",
+      "l": "dort"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwei",
+      "l": "zwei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tassen",
+      "l": "Tasse",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er gibt Lena eine Tasse.",
+    "en": "He gives Lena a cup.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tasse",
+      "l": "Tasse"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Gleich kommt die Sonne“, sagt er.",
+    "en": "“The sun will be up any minute,” he says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Gleich",
+      "l": "gleich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonne",
+      "l": "Sonne"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Wasser wird langsam hell, und dann sieht Lena die Stadt.",
+    "en": "The water slowly grows light, and then Lena sees the city.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wasser",
+      "l": "Wasser"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wird",
+      "l": "werden"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hell",
+      "l": "hell"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stadt",
+      "l": "Stadt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Das ist Oslo. Willkommen!“, sagt Per.",
+    "en": "“That’s Oslo. Welcome!” says Per.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Oslo",
+      "l": "Oslo"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Willkommen",
+      "l": "willkommen"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Per",
+      "l": "Per"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lena trinkt ihren Kaffee. Sie mag die Stadt schon jetzt.",
+    "en": "Lena drinks her coffee. She likes the city already.",
+    "t": [
+     {
+      "w": "Lena",
+      "l": "Lena"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "trinkt",
+      "l": "trinken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihren",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sie",
+      "l": "Sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mag",
+      "l": "mögen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stadt",
+      "l": "Stadt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schon",
+      "l": "schon"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Warum fährt Lena nach Oslo?",
+   "en": "Why is Lena going to Oslo?",
+   "t": [
+    {
+     "w": "Warum",
+     "l": "warum"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "fährt",
+     "l": "fahren"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Lena",
+     "l": "Lena"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nach",
+     "l": "nach"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Oslo",
+     "l": "Oslo"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Sie macht dort Urlaub",
+    "Sie hat dort eine neue Arbeit",
+    "Sie besucht Per"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Was nimmt Lena am Buffet?",
+   "en": "What does Lena take at the buffet?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nimmt",
+     "l": "nehmen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Lena",
+     "l": "Lena"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Buffet",
+     "l": "Buffet"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Brot und Salat",
+    "Fisch und Kartoffeln",
+    "Kaffee und Kuchen"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was bringt Per am Morgen?",
+   "en": "What does Per bring in the morning?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "bringt",
+     "l": "bringen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Per",
+     "l": "Per"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Morgen",
+     "l": "Morgen",
+     "pl": false
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Ein Foto",
+    "Zwei Tassen Kaffee",
+    "Fisch und Brot"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/die-nachtfaehre.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3648
+   ],
+   [
+    3648,
+    6624
+   ],
+   [
+    6624,
+    8832
+   ],
+   [
+    8832,
+    14136
+   ],
+   [
+    14136,
+    17184
+   ],
+   [
+    17184,
+    20592
+   ],
+   [
+    20592,
+    25248
+   ],
+   [
+    25248,
+    29928
+   ],
+   [
+    29928,
+    33048
+   ],
+   [
+    33048,
+    36072
+   ],
+   [
+    36072,
+    39432
+   ],
+   [
+    39432,
+    43824
+   ],
+   [
+    43824,
+    47520
+   ],
+   [
+    47520,
+    51336
+   ],
+   [
+    51336,
+    54648
+   ],
+   [
+    54648,
+    57888
+   ],
+   [
+    57888,
+    60120
+   ],
+   [
+    60120,
+    64440
+   ],
+   [
+    64440,
+    68352
+   ],
+   [
+    68352,
+    71064
+   ],
+   [
+    71064,
+    74088
+   ],
+   [
+    74088,
+    79152
+   ],
+   [
+    79152,
+    83640
+   ],
+   [
+    83640,
+    88920
+   ]
+  ]
+ }
+}

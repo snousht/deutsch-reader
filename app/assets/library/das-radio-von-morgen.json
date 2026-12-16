@@ -1,0 +1,2048 @@
+{
+ "schema": 1,
+ "id": "das-radio-von-morgen",
+ "version": 1,
+ "title": {
+  "de": "Das Radio von morgen",
+  "en": "Tomorrow’s radio"
+ },
+ "level": "A2",
+ "tags": [
+  "sci-fi",
+  "technology"
+ ],
+ "lex": {
+  "Weber": {
+   "head": "Weber",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Mr Weber, a retired man",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Kraus": {
+   "head": "Kraus",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Mrs Kraus, his neighbour",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Schraubenzieher": {
+   "head": "Schraubenzieher",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Schraubenzieher",
+   "forms": null,
+   "gloss": "screwdriver",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Draht": {
+   "head": "Draht",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Drähte",
+   "forms": null,
+   "gloss": "wire",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Knopf": {
+   "head": "Knopf",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Knöpfe",
+   "forms": null,
+   "gloss": "button, knob",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Herr Weber ist Rentner und wohnt allein in einer kleinen Stadt.",
+    "en": "Mr Weber is retired and lives alone in a small town.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Weber",
+      "l": "Weber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Rentner",
+      "l": "Rentner",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wohnt",
+      "l": "wohnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "allein",
+      "l": "allein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einer",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stadt",
+      "l": "Stadt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er repariert gern alte Dinge.",
+    "en": "He likes repairing old things.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "repariert",
+      "l": "reparieren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gern",
+      "l": "gern"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alte",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Dinge",
+      "l": "Ding",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Auf dem Markt kauft er ein altes Radio für fünf Euro.",
+    "en": "At the market he buys an old radio for five euros.",
+    "t": [
+     {
+      "w": "Auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Markt",
+      "l": "Markt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kauft",
+      "l": "kaufen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "altes",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Radio",
+      "l": "Radio"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fünf",
+      "l": "fünf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Euro",
+      "l": "Euro"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Zu Hause öffnet er es mit einem Schraubenzieher.",
+    "en": "At home he opens it with a screwdriver.",
+    "t": [
+     {
+      "w": "Zu",
+      "l": "zu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hause",
+      "l": "Haus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "öffnet",
+      "l": "öffnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schraubenzieher",
+      "l": "Schraubenzieher",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Im Radio sind viele alte Drähte.",
+    "en": "Inside the radio there are lots of old wires.",
+    "t": [
+     {
+      "w": "Im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Radio",
+      "l": "Radio"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sind",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "viele",
+      "l": "viel",
+      "g": "many"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alte",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Drähte",
+      "l": "Draht",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Nach zwei Tagen sind die Drähte wieder gut.",
+    "en": "After two days the wires are fine again.",
+    "t": [
+     {
+      "w": "Nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwei",
+      "l": "zwei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tagen",
+      "l": "Tag",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sind",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Drähte",
+      "l": "Draht",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wieder",
+      "l": "wieder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Dienstag drückt Herr Weber am Abend auf den Knopf.",
+    "en": "On Tuesday evening Mr Weber presses the button.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Dienstag",
+      "l": "Dienstag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "drückt",
+      "l": "drücken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Weber",
+      "l": "Weber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abend",
+      "l": "Abend"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Knopf",
+      "l": "Knopf"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Zuerst hört er nur Musik.",
+    "en": "At first he only hears music.",
+    "t": [
+     {
+      "w": "Zuerst",
+      "l": "zuerst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hört",
+      "l": "hören"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nur",
+      "l": "nur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Musik",
+      "l": "Musik"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann sagt eine Frau: „Guten Abend. Heute ist Mittwoch.“",
+    "en": "Then a woman says: “Good evening. Today is Wednesday.”",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Guten",
+      "l": "gut"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abend",
+      "l": "Abend"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mittwoch",
+      "l": "Mittwoch"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Komisch, denkt Herr Weber. Heute ist doch Dienstag!",
+    "en": "Strange, thinks Mr Weber. But today is Tuesday!",
+    "t": [
+     {
+      "w": "Komisch",
+      "l": "komisch"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "denkt",
+      "l": "denken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Weber",
+      "l": "Weber"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "doch",
+      "l": "doch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Dienstag",
+      "l": "Dienstag"
+     },
+     {
+      "w": "!"
+     }
+    ]
+   },
+   {
+    "de": "„Das Wetter: Heute hat es ab drei Uhr geregnet.“",
+    "en": "“The weather: today it rained from three o’clock.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wetter",
+      "l": "Wetter"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ab",
+      "l": "ab"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "drei",
+      "l": "drei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geregnet",
+      "l": "regnen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Er sieht aus dem Fenster, und der Himmel ist ganz klar.",
+    "en": "He looks out of the window, and the sky is completely clear.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fenster",
+      "l": "Fenster",
+      "pl": false
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Himmel",
+      "l": "Himmel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganz",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "klar",
+      "l": "klar"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Mittwoch kommen um drei Uhr die Wolken.",
+    "en": "On Wednesday the clouds come at three o’clock.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mittwoch",
+      "l": "Mittwoch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommen",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "drei",
+      "l": "drei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wolken",
+      "l": "Wolke",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es regnet den ganzen Nachmittag.",
+    "en": "It rains all afternoon.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "regnet",
+      "l": "regnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganzen",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nachmittag",
+      "l": "Nachmittag"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Weber sitzt am Fenster und denkt lange nach.",
+    "en": "Mr Weber sits at the window and thinks for a long time.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Weber",
+      "l": "Weber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sitzt",
+      "l": "sitzen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fenster",
+      "l": "Fenster",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "denkt",
+      "l": "denken",
+      "g": "thinks; nachdenken = to think hard"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lange",
+      "l": "lange"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er versteht: Das Radio ist immer einen Tag weiter.",
+    "en": "He understands: the radio is always one day ahead.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "versteht",
+      "l": "verstehen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Radio",
+      "l": "Radio"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "immer",
+      "l": "immer"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tag",
+      "l": "Tag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weiter",
+      "l": "weiter"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er sagt niemandem etwas davon.",
+    "en": "He tells nobody about it.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "niemandem",
+      "l": "niemand"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "etwas",
+      "l": "etwas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "davon",
+      "l": "von"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Frau Kraus wohnt nebenan und hat einen kleinen Hund.",
+    "en": "Mrs Kraus lives next door and has a small dog.",
+    "t": [
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kraus",
+      "l": "Kraus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wohnt",
+      "l": "wohnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nebenan",
+      "l": "nebenan"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hund",
+      "l": "Hund"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jetzt hilft Herr Weber ihr jeden Morgen.",
+    "en": "Now Mr Weber helps her every morning.",
+    "t": [
+     {
+      "w": "Jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hilft",
+      "l": "helfen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Weber",
+      "l": "Weber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihr",
+      "l": "ihr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jeden",
+      "l": "jeder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Morgen",
+      "l": "Morgen",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Heute keine Wäsche nach draußen, Frau Kraus. Um drei regnet es.“",
+    "en": "“No washing outside today, Mrs Kraus. It’ll rain at three.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "keine",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wäsche",
+      "l": "Wäsche"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "draußen",
+      "l": "draußen"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kraus",
+      "l": "Kraus"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "drei",
+      "l": "drei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "regnet",
+      "l": "regnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Sie lacht und fragt: „Woher wissen Sie das?“",
+    "en": "She laughs and asks: “How do you know that?”",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Woher",
+      "l": "woher"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wissen",
+      "l": "wissen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sie",
+      "l": "Sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Ich habe ein altes Radio“, sagt er nur.",
+    "en": "“I have an old radio,” is all he says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "habe",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "altes",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Radio",
+      "l": "Radio"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nur",
+      "l": "nur"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Eines Tages bringt sie ihm einen Kuchen und bleibt zum Kaffee.",
+    "en": "One day she brings him a cake and stays for coffee.",
+    "t": [
+     {
+      "w": "Eines",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tages",
+      "l": "Tag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bringt",
+      "l": "bringen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihm",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kuchen",
+      "l": "Kuchen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bleibt",
+      "l": "bleiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jetzt kommt sie jeden Sonntag.",
+    "en": "Now she comes every Sunday.",
+    "t": [
+     {
+      "w": "Jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jeden",
+      "l": "jeder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonntag",
+      "l": "Sonntag"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Für Sonntag braucht er kein Radio. Er weiß: Der Tag wird schön.",
+    "en": "For Sunday he needs no radio. He knows the day will be lovely.",
+    "t": [
+     {
+      "w": "Für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonntag",
+      "l": "Sonntag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "braucht",
+      "l": "brauchen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kein",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Radio",
+      "l": "Radio"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weiß",
+      "l": "wissen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tag",
+      "l": "Tag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wird",
+      "l": "werden"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schön",
+      "l": "schön"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Was kauft Herr Weber auf dem Markt?",
+   "en": "What does Mr Weber buy at the market?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kauft",
+     "l": "kaufen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Herr",
+     "l": "Herr"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Weber",
+     "l": "Weber"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "auf",
+     "l": "auf"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "dem",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Markt",
+     "l": "Markt"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Ein altes Radio",
+    "Einen Hund",
+    "Einen Kuchen"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Was ist komisch am Radio?",
+   "en": "What is strange about the radio?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "ist",
+     "l": "sein"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "komisch",
+     "l": "komisch"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Radio",
+     "l": "Radio"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Es spielt nur Musik",
+    "Es ist immer einen Tag weiter",
+    "Es spricht nur mit Herrn Weber"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was macht Frau Kraus jetzt jeden Sonntag?",
+   "en": "What does Mrs Kraus do every Sunday now?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "macht",
+     "l": "machen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Frau",
+     "l": "Frau"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Kraus",
+     "l": "Kraus"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "jetzt",
+     "l": "jetzt"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "jeden",
+     "l": "jeder"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Sonntag",
+     "l": "Sonntag"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Sie geht in den Park",
+    "Sie kommt zu Herrn Weber",
+    "Sie kauft ein Radio"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/das-radio-von-morgen.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    4776
+   ],
+   [
+    4776,
+    7560
+   ],
+   [
+    7560,
+    12024
+   ],
+   [
+    12024,
+    15864
+   ],
+   [
+    15864,
+    19104
+   ],
+   [
+    19104,
+    22992
+   ],
+   [
+    22992,
+    27528
+   ],
+   [
+    27528,
+    30384
+   ],
+   [
+    30384,
+    36288
+   ],
+   [
+    36288,
+    41784
+   ],
+   [
+    41784,
+    46296
+   ],
+   [
+    46296,
+    51120
+   ],
+   [
+    51120,
+    54864
+   ],
+   [
+    54864,
+    58104
+   ],
+   [
+    58104,
+    62136
+   ],
+   [
+    62136,
+    66528
+   ],
+   [
+    66528,
+    69576
+   ],
+   [
+    69576,
+    73896
+   ],
+   [
+    73896,
+    77424
+   ],
+   [
+    77424,
+    83616
+   ],
+   [
+    83616,
+    87456
+   ],
+   [
+    87456,
+    91224
+   ],
+   [
+    91224,
+    95928
+   ],
+   [
+    95928,
+    98856
+   ],
+   [
+    98856,
+    105240
+   ]
+  ]
+ }
+}

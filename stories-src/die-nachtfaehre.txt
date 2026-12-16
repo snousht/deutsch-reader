@@ -1,0 +1,44 @@
+id: die-nachtfaehre
+title: Die Nachtfähre | The night ferry
+level: A2
+tags: travel, sea, food
+new: Fähre = die | Fähren | ferry
+new: Buffet = das | Buffets | buffet
+new: Kabine = die | Kabinen | cabin
+name: Lena = Lena, a name
+name: Per = Per, a Norwegian name
+name: Kiel = Kiel, a port city in north Germany
+name: Oslo = Oslo, the capital of Norway
+
+#
+Lena fährt heute von Kiel nach Oslo. | Lena is travelling from Kiel to Oslo today.
+Sie macht dort eine Woche Urlaub. | She is spending a week’s holiday there.
+Sie nimmt die Fähre. | She is taking the ferry.
+Das Schiff fährt{abfahren} am Nachmittag ab und kommt{ankommen} morgens in Oslo an. | The ship leaves in the afternoon and arrives in Oslo in the morning.
+Lena hat eine kleine Kabine. | Lena has a small cabin.
+Die Kabine ist eng, aber sauber. | The cabin is cramped, but clean.
+#
+Um sieben Uhr hat Lena Hunger, und sie geht zum Buffet. | At seven o’clock Lena is hungry, and she goes to the buffet.
+Es gibt Fisch, Brot, Salat und Kartoffeln. | There is fish, bread, salad and potatoes.
+Lena nimmt Fisch und Kartoffeln. | Lena takes fish and potatoes.
+Neben ihr sitzt ein alter Mann. | An old man is sitting next to her.
+Er heißt Per und wohnt in Oslo. | His name is Per and he lives in Oslo.
+„Ich fahre oft mit der Fähre nach Hause“, sagt er. | “I often take the ferry home,” he says.
+Lena sagt: „Ich war noch nie in Oslo.“ | Lena says: “I’ve never been to Oslo.”
+#
+Nach dem Essen geht Lena in ihre Kabine. | After dinner Lena goes to her cabin.
+Das Schiff fährt ruhig durch die Nacht. | The ship sails calmly through the night.
+Sie liegt im Bett und hört das Meer. | She lies in bed and listens to the sea.
+Bald schläft{schlafen|falls asleep; einschlafen = to fall asleep} sie ein. | Soon she falls asleep.
+#
+Am Morgen steht{aufstehen} Lena früh auf und geht nach draußen. | In the morning Lena gets up early and goes outside.
+Per steht schon dort, mit zwei Tassen Kaffee. | Per is already standing there, with two cups of coffee.
+Er gibt Lena eine Tasse. | He gives Lena a cup.
+„Gleich kommt die Sonne“, sagt er. | “The sun will be up any minute,” he says.
+Das Wasser wird langsam hell, und dann sieht Lena die Stadt. | The water slowly grows light, and then Lena sees the city.
+„Das ist Oslo. Willkommen!“, sagt Per. | “That’s Oslo. Welcome!” says Per.
+Lena trinkt ihren Kaffee. Sie mag die Stadt schon jetzt. | Lena drinks her coffee. She likes the city already.
+
+quiz: Warum fährt Lena nach Oslo? | Why is Lena going to Oslo? | *Sie macht dort Urlaub / Sie hat dort eine neue Arbeit / Sie besucht Per
+quiz: Was nimmt Lena am Buffet? | What does Lena take at the buffet? | Brot und Salat / *Fisch und Kartoffeln / Kaffee und Kuchen
+quiz: Was bringt Per am Morgen? | What does Per bring in the morning? | Ein Foto / *Zwei Tassen Kaffee / Fisch und Brot

@@ -1,0 +1,42 @@
+id: unter-dem-eis
+title: Unter dem Eis | Under the ice
+level: A2
+tags: science, sea, animals
+new: Forschungsschiff = das | Forschungsschiffe | research ship
+new: Roboter = der | Roboter | robot
+new: Robbe = die | Robben | seal
+new: Wissenschaftlerin = die | Wissenschaftlerinnen | scientist (female)
+name: Mara = Mara, a name
+
+#
+Mara ist Wissenschaftlerin. | Mara is a scientist.
+Sie arbeitet auf einem Forschungsschiff. | She works on a research ship.
+Das Schiff liegt weit im Norden, im Eis. | The ship lies far in the north, in the ice.
+Es ist Ende April und sehr kalt. | It is the end of April and very cold.
+Aber die Sonne geht{gehen|goes; untergehen = to set} nachts nicht mehr unter. | But the sun no longer sets at night.
+#
+Mara hat einen kleinen Roboter mit einer Kamera. | Mara has a small robot with a camera.
+Der Roboter kann unter dem Eis schwimmen und Fotos machen. | The robot can swim under the ice and take photos.
+Mara will sehen, was dort unten lebt. | Mara wants to see what lives down there.
+Sie lässt den Roboter ins Wasser. | She lets the robot down into the water.
+Dann sitzt sie vor dem Computer und wartet. | Then she sits in front of the computer and waits.
+#
+Mittags geht Mara in die Küche. | At midday Mara goes to the kitchen.
+Der Koch hat Suppe für alle gemacht. | The cook has made soup for everyone.
+Die Suppe ist heiß und sehr gut. | The soup is hot and very good.
+Draußen sind es fünfzehn Grad unter null. | Outside it is fifteen degrees below zero.
+Mara trinkt noch einen Tee und isst ein Stück Brot. | Mara has another tea and eats a piece of bread.
+#
+Am Nachmittag kommt{kommen|comes; zurückkommen = to come back} der Roboter zurück. | In the afternoon the robot comes back.
+Mara sieht die Fotos auf dem Computer. | Mara looks at the photos on the computer.
+Sie sieht Fische und viele{viel|many, lots of} kleine Tiere. | She sees fish and lots of small animals.
+Das Wasser unter dem Eis ist nicht leer. | The water under the ice is not empty.
+Dann geht sie nach draußen. | Then she goes outside.
+Auf dem Eis liegt eine Robbe. | A seal is lying on the ice.
+Die Robbe sieht{ansehen} Mara an und bleibt ganz ruhig. | The seal looks at Mara and stays quite calm.
+Abends schreibt Mara ihrem Vater. | In the evening Mara writes to her father.
+„Heute habe ich neue Nachbarn gesehen. Sie wohnen unter dem Eis.“ | “Today I saw some new neighbours. They live under the ice.”
+
+quiz: Was macht der Roboter? | What does the robot do? | Er kocht Suppe / *Er macht Fotos unter dem Eis / Er sucht eine Robbe
+quiz: Was macht Mara mittags? | What does Mara do at midday? | *Sie geht in die Küche / Sie schreibt ihrem Vater / Sie geht nach draußen
+quiz: Wen nennt Mara „neue Nachbarn“? | Who does Mara call “new neighbours”? | Den Koch / *Die Tiere unter dem Eis / Ihren Vater

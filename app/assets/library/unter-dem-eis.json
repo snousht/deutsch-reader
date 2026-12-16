@@ -1,0 +1,1690 @@
+{
+ "schema": 1,
+ "id": "unter-dem-eis",
+ "version": 1,
+ "title": {
+  "de": "Unter dem Eis",
+  "en": "Under the ice"
+ },
+ "level": "A2",
+ "tags": [
+  "science",
+  "sea",
+  "animals"
+ ],
+ "lex": {
+  "Mara": {
+   "head": "Mara",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Mara, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Forschungsschiff": {
+   "head": "Forschungsschiff",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Forschungsschiffe",
+   "forms": null,
+   "gloss": "research ship",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Roboter": {
+   "head": "Roboter",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Roboter",
+   "forms": null,
+   "gloss": "robot",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Robbe": {
+   "head": "Robbe",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Robben",
+   "forms": null,
+   "gloss": "seal",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Wissenschaftlerin": {
+   "head": "Wissenschaftlerin",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Wissenschaftlerinnen",
+   "forms": null,
+   "gloss": "scientist (female)",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Mara ist Wissenschaftlerin.",
+    "en": "Mara is a scientist.",
+    "t": [
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wissenschaftlerin",
+      "l": "Wissenschaftlerin"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie arbeitet auf einem Forschungsschiff.",
+    "en": "She works on a research ship.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "arbeitet",
+      "l": "arbeiten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Forschungsschiff",
+      "l": "Forschungsschiff"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Schiff liegt weit im Norden, im Eis.",
+    "en": "The ship lies far in the north, in the ice.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schiff",
+      "l": "Schiff"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liegt",
+      "l": "liegen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weit",
+      "l": "weit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Norden",
+      "l": "Norden"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Eis",
+      "l": "Eis"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es ist Ende April und sehr kalt.",
+    "en": "It is the end of April and very cold.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ende",
+      "l": "Ende"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "April",
+      "l": "April"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kalt",
+      "l": "kalt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Aber die Sonne geht nachts nicht mehr unter.",
+    "en": "But the sun no longer sets at night.",
+    "t": [
+     {
+      "w": "Aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sonne",
+      "l": "Sonne"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen",
+      "g": "goes; untergehen = to set"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nachts",
+      "l": "nachts"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mehr",
+      "l": "mehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unter",
+      "l": "unter"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Mara hat einen kleinen Roboter mit einer Kamera.",
+    "en": "Mara has a small robot with a camera.",
+    "t": [
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einer",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kamera",
+      "l": "Kamera"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Roboter kann unter dem Eis schwimmen und Fotos machen.",
+    "en": "The robot can swim under the ice and take photos.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kann",
+      "l": "können"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Eis",
+      "l": "Eis"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schwimmen",
+      "l": "schwimmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fotos",
+      "l": "Foto",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "machen",
+      "l": "machen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Mara will sehen, was dort unten lebt.",
+    "en": "Mara wants to see what lives down there.",
+    "t": [
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "will",
+      "l": "wollen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehen",
+      "l": "sehen"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "was",
+      "l": "was"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dort",
+      "l": "dort"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unten",
+      "l": "unten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lebt",
+      "l": "leben"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie lässt den Roboter ins Wasser.",
+    "en": "She lets the robot down into the water.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lässt",
+      "l": "lassen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ins",
+      "l": "in",
+      "g": "into the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wasser",
+      "l": "Wasser"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann sitzt sie vor dem Computer und wartet.",
+    "en": "Then she sits in front of the computer and waits.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sitzt",
+      "l": "sitzen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vor",
+      "l": "vor"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wartet",
+      "l": "warten"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Mittags geht Mara in die Küche.",
+    "en": "At midday Mara goes to the kitchen.",
+    "t": [
+     {
+      "w": "Mittags",
+      "l": "Mittag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Küche",
+      "l": "Küche"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Koch hat Suppe für alle gemacht.",
+    "en": "The cook has made soup for everyone.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Koch",
+      "l": "Koch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Suppe",
+      "l": "Suppe"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alle",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gemacht",
+      "l": "machen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Suppe ist heiß und sehr gut.",
+    "en": "The soup is hot and very good.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Suppe",
+      "l": "Suppe"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heiß",
+      "l": "heiß"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Draußen sind es fünfzehn Grad unter null.",
+    "en": "Outside it is fifteen degrees below zero.",
+    "t": [
+     {
+      "w": "Draußen",
+      "l": "draußen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sind",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fünfzehn",
+      "l": "fünfzehn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Grad",
+      "l": "Grad"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "null",
+      "l": "null"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Mara trinkt noch einen Tee und isst ein Stück Brot.",
+    "en": "Mara has another tea and eats a piece of bread.",
+    "t": [
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "trinkt",
+      "l": "trinken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tee",
+      "l": "Tee"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stück",
+      "l": "Stück"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brot",
+      "l": "Brot"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Nachmittag kommt der Roboter zurück.",
+    "en": "In the afternoon the robot comes back.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nachmittag",
+      "l": "Nachmittag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen",
+      "g": "comes; zurückkommen = to come back"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zurück",
+      "l": "zurück"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Mara sieht die Fotos auf dem Computer.",
+    "en": "Mara looks at the photos on the computer.",
+    "t": [
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fotos",
+      "l": "Foto",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Computer",
+      "l": "Computer",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie sieht Fische und viele kleine Tiere.",
+    "en": "She sees fish and lots of small animals.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fische",
+      "l": "Fisch",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "viele",
+      "l": "viel",
+      "g": "many, lots of"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleine",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tiere",
+      "l": "Tier",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Wasser unter dem Eis ist nicht leer.",
+    "en": "The water under the ice is not empty.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wasser",
+      "l": "Wasser"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Eis",
+      "l": "Eis"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "leer",
+      "l": "leer"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann geht sie nach draußen.",
+    "en": "Then she goes outside.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "draußen",
+      "l": "draußen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Auf dem Eis liegt eine Robbe.",
+    "en": "A seal is lying on the ice.",
+    "t": [
+     {
+      "w": "Auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Eis",
+      "l": "Eis"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liegt",
+      "l": "liegen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Robbe",
+      "l": "Robbe"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Robbe sieht Mara an und bleibt ganz ruhig.",
+    "en": "The seal looks at Mara and stays quite calm.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Robbe",
+      "l": "Robbe"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "ansehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bleibt",
+      "l": "bleiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ganz",
+      "l": "ganz"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ruhig",
+      "l": "ruhig"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Abends schreibt Mara ihrem Vater.",
+    "en": "In the evening Mara writes to her father.",
+    "t": [
+     {
+      "w": "Abends",
+      "l": "Abend"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schreibt",
+      "l": "schreiben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mara",
+      "l": "Mara"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihrem",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Vater",
+      "l": "Vater"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Heute habe ich neue Nachbarn gesehen. Sie wohnen unter dem Eis.“",
+    "en": "“Today I saw some new neighbours. They live under the ice.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "habe",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neue",
+      "l": "neu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nachbarn",
+      "l": "Nachbar",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gesehen",
+      "l": "sehen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sie",
+      "l": "Sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wohnen",
+      "l": "wohnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Eis",
+      "l": "Eis"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Was macht der Roboter?",
+   "en": "What does the robot do?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "macht",
+     "l": "machen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "der",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Roboter",
+     "l": "Roboter",
+     "pl": false
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Er kocht Suppe",
+    "Er macht Fotos unter dem Eis",
+    "Er sucht eine Robbe"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was macht Mara mittags?",
+   "en": "What does Mara do at midday?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "macht",
+     "l": "machen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Mara",
+     "l": "Mara"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "mittags",
+     "l": "mittags"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Sie geht in die Küche",
+    "Sie schreibt ihrem Vater",
+    "Sie geht nach draußen"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Wen nennt Mara „neue Nachbarn“?",
+   "en": "Who does Mara call “new neighbours”?",
+   "t": [
+    {
+     "w": "Wen",
+     "l": "wer"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nennt",
+     "l": "nennen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Mara",
+     "l": "Mara"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "„"
+    },
+    {
+     "w": "neue",
+     "l": "neu"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Nachbarn",
+     "l": "Nachbar",
+     "pl": true
+    },
+    {
+     "w": "“"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Den Koch",
+    "Die Tiere unter dem Eis",
+    "Ihren Vater"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/unter-dem-eis.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    2904
+   ],
+   [
+    2904,
+    6312
+   ],
+   [
+    6312,
+    10104
+   ],
+   [
+    10104,
+    13464
+   ],
+   [
+    13464,
+    16704
+   ],
+   [
+    16704,
+    20976
+   ],
+   [
+    20976,
+    25488
+   ],
+   [
+    25488,
+    29376
+   ],
+   [
+    29376,
+    32304
+   ],
+   [
+    32304,
+    35952
+   ],
+   [
+    35952,
+    39096
+   ],
+   [
+    39096,
+    42480
+   ],
+   [
+    42480,
+    45720
+   ],
+   [
+    45720,
+    50328
+   ],
+   [
+    50328,
+    54528
+   ],
+   [
+    54528,
+    58080
+   ],
+   [
+    58080,
+    61512
+   ],
+   [
+    61512,
+    64824
+   ],
+   [
+    64824,
+    68304
+   ],
+   [
+    68304,
+    70776
+   ],
+   [
+    70776,
+    73560
+   ],
+   [
+    73560,
+    77520
+   ],
+   [
+    77520,
+    80664
+   ],
+   [
+    80664,
+    86712
+   ]
+  ]
+ }
+}

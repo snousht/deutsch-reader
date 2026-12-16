@@ -1,0 +1,1616 @@
+{
+ "schema": 1,
+ "id": "essen-im-all",
+ "version": 1,
+ "title": {
+  "de": "Essen im All",
+  "en": "Food in space"
+ },
+ "level": "A1",
+ "tags": [
+  "space",
+  "food",
+  "technology"
+ ],
+ "lex": {
+  "Nina": {
+   "head": "Nina",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Nina, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Ivan": {
+   "head": "Ivan",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Ivan, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Europa": {
+   "head": "Europa",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Europe",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Raumstation": {
+   "head": "Raumstation",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Raumstationen",
+   "forms": null,
+   "gloss": "space station",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Tüte": {
+   "head": "Tüte",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Tüten",
+   "forms": null,
+   "gloss": "packet, pouch",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Tortilla": {
+   "head": "Tortilla",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Tortillas",
+   "forms": null,
+   "gloss": "tortilla, a flat bread",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Krümel": {
+   "head": "Krümel",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Krümel",
+   "forms": null,
+   "gloss": "crumb",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Nina arbeitet auf einer Raumstation.",
+    "en": "Nina works on a space station.",
+    "t": [
+     {
+      "w": "Nina",
+      "l": "Nina"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "arbeitet",
+      "l": "arbeiten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einer",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Raumstation",
+      "l": "Raumstation"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Ihre Familie ist sehr weit weg.",
+    "en": "Her family is very far away.",
+    "t": [
+     {
+      "w": "Ihre",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Familie",
+      "l": "Familie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weit",
+      "l": "weit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weg",
+      "l": "weg"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Auf der Raumstation fliegt alles, auch das Essen.",
+    "en": "On the space station everything floats, even the food.",
+    "t": [
+     {
+      "w": "Auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Raumstation",
+      "l": "Raumstation"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fliegt",
+      "l": "fliegen",
+      "g": "flies, floats (here)"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alles",
+      "l": "all"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Essen",
+      "l": "Essen",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Das Essen kommt in kleinen Tüten.",
+    "en": "The food comes in small pouches.",
+    "t": [
+     {
+      "w": "Das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Essen",
+      "l": "Essen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tüten",
+      "l": "Tüte",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Um sieben Uhr hat Nina Hunger.",
+    "en": "At seven o’clock Nina is hungry.",
+    "t": [
+     {
+      "w": "Um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieben",
+      "l": "sieben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nina",
+      "l": "Nina"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hunger",
+      "l": "Hunger"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Ihr Frühstück ist in einer Tüte.",
+    "en": "Her breakfast is in a pouch.",
+    "t": [
+     {
+      "w": "Ihr",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frühstück",
+      "l": "Frühstück"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einer",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tüte",
+      "l": "Tüte"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie gibt heißes Wasser in die Tüte und wartet zehn Minuten.",
+    "en": "She puts hot water into the pouch and waits ten minutes.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heißes",
+      "l": "heiß"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wasser",
+      "l": "Wasser"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tüte",
+      "l": "Tüte"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wartet",
+      "l": "warten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zehn",
+      "l": "zehn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Minuten",
+      "l": "Minute",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann öffnet sie die Tüte und isst langsam.",
+    "en": "Then she opens the pouch and eats slowly.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "öffnet",
+      "l": "öffnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tüte",
+      "l": "Tüte"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Den Kaffee trinkt sie auch aus einer Tüte.",
+    "en": "She drinks her coffee from a pouch too.",
+    "t": [
+     {
+      "w": "Den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kaffee",
+      "l": "Kaffee"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "trinkt",
+      "l": "trinken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einer",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tüte",
+      "l": "Tüte"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Mittag gibt es kein Brot.",
+    "en": "At midday there is no bread.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mittag",
+      "l": "Mittag"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kein",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brot",
+      "l": "Brot"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Brot macht Krümel, und die Krümel fliegen durch die Raumstation.",
+    "en": "Bread makes crumbs, and the crumbs float through the space station.",
+    "t": [
+     {
+      "w": "Brot",
+      "l": "Brot"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krümel",
+      "l": "Krümel",
+      "pl": false
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krümel",
+      "l": "Krümel",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fliegen",
+      "l": "fliegen",
+      "g": "fly, float (here)"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Raumstation",
+      "l": "Raumstation"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie können in die Maschinen kommen.",
+    "en": "They can get into the machines.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "können",
+      "l": "können"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Maschinen",
+      "l": "Maschine",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommen",
+      "l": "kommen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Darum isst Nina eine Tortilla.",
+    "en": "So Nina eats a tortilla.",
+    "t": [
+     {
+      "w": "Darum",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nina",
+      "l": "Nina"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tortilla",
+      "l": "Tortilla"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie legt Fleisch und Tomaten auf die Tortilla.",
+    "en": "She puts meat and tomatoes on the tortilla.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "legt",
+      "l": "legen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fleisch",
+      "l": "Fleisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tomaten",
+      "l": "Tomate",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tortilla",
+      "l": "Tortilla"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Eine Tortilla macht fast keine Krümel.",
+    "en": "A tortilla makes almost no crumbs.",
+    "t": [
+     {
+      "w": "Eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tortilla",
+      "l": "Tortilla"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fast",
+      "l": "fast"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "keine",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krümel",
+      "l": "Krümel",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Am Abend hat Ivan Geburtstag.",
+    "en": "In the evening it is Ivan’s birthday.",
+    "t": [
+     {
+      "w": "Am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Abend",
+      "l": "Abend"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ivan",
+      "l": "Ivan"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Geburtstag",
+      "l": "Geburtstag"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er ist Ninas Kollege.",
+    "en": "He is Nina’s colleague.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ninas",
+      "l": "Nina"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kollege",
+      "l": "Kollege"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Alle sind zusammen am Tisch.",
+    "en": "Everyone is together at the table.",
+    "t": [
+     {
+      "w": "Alle",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sind",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zusammen",
+      "l": "zusammen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tisch",
+      "l": "Tisch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Es gibt keinen Kuchen, aber eine Tortilla mit Schokolade.",
+    "en": "There is no cake, but there is a tortilla with chocolate.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "keinen",
+      "l": "kein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kuchen",
+      "l": "Kuchen",
+      "pl": false
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tortilla",
+      "l": "Tortilla"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Schokolade",
+      "l": "Schokolade"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Alle sagen: „Alles Gute, Ivan!“",
+    "en": "Everyone says: “Happy birthday, Ivan!”",
+    "t": [
+     {
+      "w": "Alle",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagen",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Alles",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Gute",
+      "l": "gut"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ivan",
+      "l": "Ivan"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Durch das Fenster sieht Nina Europa.",
+    "en": "Through the window Nina can see Europe.",
+    "t": [
+     {
+      "w": "Durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fenster",
+      "l": "Fenster",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nina",
+      "l": "Nina"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Europa",
+      "l": "Europa"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dort unten ist ihre Familie.",
+    "en": "Her family is down there.",
+    "t": [
+     {
+      "w": "Dort",
+      "l": "dort"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "unten",
+      "l": "unten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihre",
+      "l": "ihr#poss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Familie",
+      "l": "Familie"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie ist weit weg, aber heute ist sie nicht allein.",
+    "en": "She is far away, but today she is not alone.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weit",
+      "l": "weit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "weg",
+      "l": "weg"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "allein",
+      "l": "allein"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Warum isst Nina kein Brot?",
+   "en": "Why doesn’t Nina eat bread?",
+   "t": [
+    {
+     "w": "Warum",
+     "l": "warum"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "isst",
+     "l": "essen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Nina",
+     "l": "Nina"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kein",
+     "l": "kein"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Brot",
+     "l": "Brot"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Brot macht Krümel",
+    "Brot ist nicht gut",
+    "Es gibt kein Wasser"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Was gibt Nina in die Tüte?",
+   "en": "What does Nina put into the pouch?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "gibt",
+     "l": "geben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Nina",
+     "l": "Nina"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "in",
+     "l": "in"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "die",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Tüte",
+     "l": "Tüte"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Kaffee",
+    "Heißes Wasser",
+    "Tomaten"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was gibt es am Abend für Ivan?",
+   "en": "What is there for Ivan in the evening?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "gibt",
+     "l": "geben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "es",
+     "l": "es"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Abend",
+     "l": "Abend"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "für",
+     "l": "für"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Ivan",
+     "l": "Ivan"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Einen Kuchen",
+    "Eine Tortilla mit Schokolade",
+    "Brot"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/essen-im-all.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3648
+   ],
+   [
+    3648,
+    6816
+   ],
+   [
+    6816,
+    10992
+   ],
+   [
+    10992,
+    14208
+   ],
+   [
+    14208,
+    17376
+   ],
+   [
+    17376,
+    20328
+   ],
+   [
+    20328,
+    25416
+   ],
+   [
+    25416,
+    29016
+   ],
+   [
+    29016,
+    32496
+   ],
+   [
+    32496,
+    35328
+   ],
+   [
+    35328,
+    40272
+   ],
+   [
+    40272,
+    43272
+   ],
+   [
+    43272,
+    46440
+   ],
+   [
+    46440,
+    50256
+   ],
+   [
+    50256,
+    53568
+   ],
+   [
+    53568,
+    56664
+   ],
+   [
+    56664,
+    59184
+   ],
+   [
+    59184,
+    61848
+   ],
+   [
+    61848,
+    66528
+   ],
+   [
+    66528,
+    70008
+   ],
+   [
+    70008,
+    73344
+   ],
+   [
+    73344,
+    76488
+   ],
+   [
+    76488,
+    80712
+   ]
+  ]
+ }
+}

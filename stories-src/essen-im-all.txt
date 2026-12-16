@@ -1,0 +1,43 @@
+id: essen-im-all
+title: Essen im All | Food in space
+level: A1
+tags: space, food, technology
+new: Raumstation = die | Raumstationen | space station
+new: Tüte = die | Tüten | packet, pouch
+new: Tortilla = die | Tortillas | tortilla, a flat bread
+new: Krümel = der | Krümel | crumb
+name: Nina = Nina, a name
+name: Ivan = Ivan, a name
+name: Europa = Europe
+
+#
+Nina arbeitet auf einer Raumstation. | Nina works on a space station.
+Ihre Familie ist sehr weit weg. | Her family is very far away.
+Auf der Raumstation fliegt{fliegen|flies, floats (here)} alles, auch das Essen. | On the space station everything floats, even the food.
+Das Essen kommt in kleinen Tüten. | The food comes in small pouches.
+#
+Um sieben Uhr hat Nina Hunger. | At seven o’clock Nina is hungry.
+Ihr Frühstück ist in einer Tüte. | Her breakfast is in a pouch.
+Sie gibt heißes Wasser in die Tüte und wartet zehn Minuten. | She puts hot water into the pouch and waits ten minutes.
+Dann öffnet sie die Tüte und isst langsam. | Then she opens the pouch and eats slowly.
+Den Kaffee trinkt sie auch aus einer Tüte. | She drinks her coffee from a pouch too.
+#
+Am Mittag gibt es kein Brot. | At midday there is no bread.
+Brot macht Krümel, und die Krümel fliegen{fliegen|fly, float (here)} durch die Raumstation. | Bread makes crumbs, and the crumbs float through the space station.
+Sie können in die Maschinen kommen. | They can get into the machines.
+Darum isst Nina eine Tortilla. | So Nina eats a tortilla.
+Sie legt Fleisch und Tomaten auf die Tortilla. | She puts meat and tomatoes on the tortilla.
+Eine Tortilla macht fast keine Krümel. | A tortilla makes almost no crumbs.
+#
+Am Abend hat Ivan Geburtstag. | In the evening it is Ivan’s birthday.
+Er ist Ninas Kollege. | He is Nina’s colleague.
+Alle sind zusammen am Tisch. | Everyone is together at the table.
+Es gibt keinen Kuchen, aber eine Tortilla mit Schokolade. | There is no cake, but there is a tortilla with chocolate.
+Alle sagen: „Alles Gute, Ivan!“ | Everyone says: “Happy birthday, Ivan!”
+Durch das Fenster sieht Nina Europa. | Through the window Nina can see Europe.
+Dort unten ist ihre Familie. | Her family is down there.
+Sie ist weit weg, aber heute ist sie nicht allein. | She is far away, but today she is not alone.
+
+quiz: Warum isst Nina kein Brot? | Why doesn’t Nina eat bread? | *Brot macht Krümel / Brot ist nicht gut / Es gibt kein Wasser
+quiz: Was gibt Nina in die Tüte? | What does Nina put into the pouch? | Kaffee / *Heißes Wasser / Tomaten
+quiz: Was gibt es am Abend für Ivan? | What is there for Ivan in the evening? | Einen Kuchen / *Eine Tortilla mit Schokolade / Brot

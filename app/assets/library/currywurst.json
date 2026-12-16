@@ -1,0 +1,1912 @@
+{
+ "schema": 1,
+ "id": "currywurst",
+ "version": 1,
+ "title": {
+  "de": "Currywurst",
+  "en": "Currywurst"
+ },
+ "level": "A1",
+ "tags": [
+  "food",
+  "Berlin",
+  "history"
+ ],
+ "lex": {
+  "Jana": {
+   "head": "Jana",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Jana, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Krüger": {
+   "head": "Krüger",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Krüger, a surname",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Berlin": {
+   "head": "Berlin",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Berlin",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Herta": {
+   "head": "Herta",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Herta, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Heuwer": {
+   "head": "Heuwer",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Heuwer, a surname",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Currywurst": {
+   "head": "Currywurst",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Currywürste",
+   "forms": null,
+   "gloss": "sausage with curry sauce",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Imbiss": {
+   "head": "Imbiss",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Imbisse",
+   "forms": null,
+   "gloss": "snack stand",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Soße": {
+   "head": "Soße",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Soßen",
+   "forms": null,
+   "gloss": "sauce",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Pappteller": {
+   "head": "Pappteller",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Pappteller",
+   "forms": null,
+   "gloss": "paper plate",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Jana ist neu in Berlin.",
+    "en": "Jana is new in Berlin.",
+    "t": [
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neu",
+      "l": "neu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berlin",
+      "l": "Berlin"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie kennt hier noch niemanden.",
+    "en": "She doesn’t know anyone here yet.",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kennt",
+      "l": "kennen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hier",
+      "l": "hier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "niemanden",
+      "l": "niemand"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Heute geht sie lange durch die Stadt, und dann hat sie Hunger.",
+    "en": "Today she walks through the city for a long time, and then she is hungry.",
+    "t": [
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "geht",
+      "l": "gehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lange",
+      "l": "lange"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stadt",
+      "l": "Stadt"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hunger",
+      "l": "Hunger"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Unter der Bahn steht ein kleiner Imbiss.",
+    "en": "Under the railway there is a small snack stand.",
+    "t": [
+     {
+      "w": "Unter",
+      "l": "unter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bahn",
+      "l": "Bahn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "stehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleiner",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Imbiss",
+      "l": "Imbiss"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Viele Leute warten dort, und Jana wartet auch.",
+    "en": "Lots of people are waiting there, and Jana waits too.",
+    "t": [
+     {
+      "w": "Viele",
+      "l": "viel",
+      "g": "many"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Leute",
+      "l": "Leute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "warten",
+      "l": "warten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dort",
+      "l": "dort"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wartet",
+      "l": "warten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Über dem Imbiss fährt ein Zug.",
+    "en": "A train goes over the stand.",
+    "t": [
+     {
+      "w": "Über",
+      "l": "über"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Imbiss",
+      "l": "Imbiss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er ist sehr laut, aber die Leute essen und lachen.",
+    "en": "It is very loud, but the people eat and laugh.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "laut",
+      "l": "laut"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Leute",
+      "l": "Leute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "essen",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lachen",
+      "l": "lachen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Mann im Imbiss heißt Herr Krüger.",
+    "en": "The man in the stand is called Mr Krüger.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mann",
+      "l": "Mann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Imbiss",
+      "l": "Imbiss"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heißt",
+      "l": "heißen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krüger",
+      "l": "Krüger"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jana bestellt eine Currywurst und ein Brötchen.",
+    "en": "Jana orders a Currywurst and a bread roll.",
+    "t": [
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bestellt",
+      "l": "bestellen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Currywurst",
+      "l": "Currywurst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brötchen",
+      "l": "Brötchen",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Krüger gibt ihr die Wurst auf einem Pappteller.",
+    "en": "Mr Krüger gives her the sausage on a paper plate.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krüger",
+      "l": "Krüger"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihr",
+      "l": "ihr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wurst",
+      "l": "Wurst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Pappteller",
+      "l": "Pappteller",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Soße ist rot und riecht gut.",
+    "en": "The sauce is red and smells good.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Soße",
+      "l": "Soße"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "rot",
+      "l": "rot"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "riecht",
+      "l": "riechen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Jana fragt: „Woher kommt die Currywurst?“",
+    "en": "Jana asks: “Where does Currywurst come from?”",
+    "t": [
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Woher",
+      "l": "woher"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Currywurst",
+      "l": "Currywurst"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Viele sagen: aus Berlin“, antwortet Herr Krüger.",
+    "en": "“Lots of people say: from Berlin,” answers Mr Krüger.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Viele",
+      "l": "viel",
+      "g": "many"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagen",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aus",
+      "l": "aus"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berlin",
+      "l": "Berlin"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "antwortet",
+      "l": "antworten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krüger",
+      "l": "Krüger"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„1949 hatte hier in Berlin eine Frau einen Imbiss.“",
+    "en": "“In 1949 a woman had a snack stand here in Berlin.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "1949"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hatte",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hier",
+      "l": "hier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berlin",
+      "l": "Berlin"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Imbiss",
+      "l": "Imbiss"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Sie hieß Herta Heuwer.“",
+    "en": "“Her name was Herta Heuwer.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hieß",
+      "l": "heißen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herta",
+      "l": "Herta"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Heuwer",
+      "l": "Heuwer"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Sie hat eine neue Soße für die Wurst gemacht.“",
+    "en": "“She made a new sauce for the sausage.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neue",
+      "l": "neu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Soße",
+      "l": "Soße"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "für",
+      "l": "für"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wurst",
+      "l": "Wurst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gemacht",
+      "l": "machen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Jana isst langsam.",
+    "en": "Jana eats slowly.",
+    "t": [
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Wurst ist heiß, und die Soße ist ein bisschen scharf.",
+    "en": "The sausage is hot, and the sauce is a little spicy.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Wurst",
+      "l": "Wurst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "heiß",
+      "l": "heiß"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Soße",
+      "l": "Soße"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bisschen",
+      "l": "bisschen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "scharf",
+      "l": "scharf"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Ein alter Mann und eine Mutter mit zwei Kindern essen auch.",
+    "en": "An old man and a mother with two children are eating too.",
+    "t": [
+     {
+      "w": "Ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alter",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mann",
+      "l": "Mann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mutter",
+      "l": "Mutter"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwei",
+      "l": "zwei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kindern",
+      "l": "Kind",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "essen",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Der Zug fährt wieder über den Imbiss.",
+    "en": "The train goes over the stand again.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Zug",
+      "l": "Zug"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wieder",
+      "l": "wieder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "über",
+      "l": "über"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Imbiss",
+      "l": "Imbiss"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Krüger fragt: „Schmeckt es?“",
+    "en": "Mr Krüger asks: “Is it good?”",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Krüger",
+      "l": "Krüger"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Schmeckt",
+      "l": "schmecken"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "es",
+      "l": "es"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Sehr gut! Ich bin neu in Berlin“, sagt Jana.",
+    "en": "“Very good! I’m new in Berlin,” says Jana.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bin",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neu",
+      "l": "neu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berlin",
+      "l": "Berlin"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Dann kommen Sie morgen wieder“, sagt er und lacht.",
+    "en": "“Then come back tomorrow,” he says, and laughs.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommen",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Sie",
+      "l": "Sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "morgen",
+      "l": "morgen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wieder",
+      "l": "wieder"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jana lacht auch.",
+    "en": "Jana laughs too.",
+    "t": [
+     {
+      "w": "Jana",
+      "l": "Jana"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auch",
+      "l": "auch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jetzt kennt sie in Berlin schon einen Menschen.",
+    "en": "Now she already knows one person in Berlin.",
+    "t": [
+     {
+      "w": "Jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kennt",
+      "l": "kennen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Berlin",
+      "l": "Berlin"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schon",
+      "l": "schon"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Menschen",
+      "l": "Mensch",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Wo steht der Imbiss?",
+   "en": "Where is the snack stand?",
+   "t": [
+    {
+     "w": "Wo",
+     "l": "wo"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "steht",
+     "l": "stehen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "der",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Imbiss",
+     "l": "Imbiss"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Unter der Bahn",
+    "Im Bahnhof",
+    "Neben einem Park"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Wer hatte 1949 einen Imbiss in Berlin?",
+   "en": "Who had a snack stand in Berlin in 1949?",
+   "t": [
+    {
+     "w": "Wer",
+     "l": "wer"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "hatte",
+     "l": "haben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "1949"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "einen",
+     "l": "ein"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Imbiss",
+     "l": "Imbiss"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "in",
+     "l": "in"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Berlin",
+     "l": "Berlin"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Herr Krüger",
+    "Herta Heuwer",
+    "Ein alter Mann"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Wen kennt Jana am Ende in Berlin?",
+   "en": "Who does Jana know in Berlin at the end?",
+   "t": [
+    {
+     "w": "Wen",
+     "l": "wer"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kennt",
+     "l": "kennen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Jana",
+     "l": "Jana"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "am",
+     "l": "an",
+     "g": "at the, by the, on the"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Ende",
+     "l": "Ende"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "in",
+     "l": "in"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Berlin",
+     "l": "Berlin"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Niemanden",
+    "Herrn Krüger",
+    "Herta Heuwer"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/currywurst.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    2952
+   ],
+   [
+    2952,
+    5688
+   ],
+   [
+    5688,
+    10296
+   ],
+   [
+    10296,
+    13872
+   ],
+   [
+    13872,
+    18240
+   ],
+   [
+    18240,
+    21168
+   ],
+   [
+    21168,
+    25776
+   ],
+   [
+    25776,
+    29184
+   ],
+   [
+    29184,
+    33312
+   ],
+   [
+    33312,
+    37056
+   ],
+   [
+    37056,
+    40368
+   ],
+   [
+    40368,
+    44208
+   ],
+   [
+    44208,
+    48792
+   ],
+   [
+    48792,
+    54960
+   ],
+   [
+    54960,
+    57480
+   ],
+   [
+    57480,
+    61176
+   ],
+   [
+    61176,
+    63648
+   ],
+   [
+    63648,
+    68352
+   ],
+   [
+    68352,
+    72816
+   ],
+   [
+    72816,
+    76056
+   ],
+   [
+    76056,
+    79200
+   ],
+   [
+    79200,
+    84504
+   ],
+   [
+    84504,
+    88800
+   ],
+   [
+    88800,
+    91056
+   ],
+   [
+    91056,
+    94752
+   ]
+  ]
+ }
+}

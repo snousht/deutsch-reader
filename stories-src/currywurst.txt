@@ -1,0 +1,47 @@
+id: currywurst
+title: Currywurst | Currywurst
+level: A1
+tags: food, Berlin, history
+new: Currywurst = die | Currywürste | sausage with curry sauce
+new: Imbiss = der | Imbisse | snack stand
+new: Soße = die | Soßen | sauce
+new: Pappteller = der | Pappteller | paper plate
+name: Jana = Jana, a name
+name: Krüger = Krüger, a surname
+name: Berlin = Berlin
+name: Herta = Herta, a name
+name: Heuwer = Heuwer, a surname
+
+#
+Jana ist neu in Berlin. | Jana is new in Berlin.
+Sie kennt hier noch niemanden. | She doesn’t know anyone here yet.
+Heute geht sie lange durch die Stadt, und dann hat sie Hunger. | Today she walks through the city for a long time, and then she is hungry.
+Unter der Bahn steht ein kleiner Imbiss. | Under the railway there is a small snack stand.
+Viele{viel|many} Leute warten dort, und Jana wartet auch. | Lots of people are waiting there, and Jana waits too.
+#
+Über dem Imbiss fährt ein Zug. | A train goes over the stand.
+Er ist sehr laut, aber die Leute essen und lachen. | It is very loud, but the people eat and laugh.
+Der Mann im Imbiss heißt Herr Krüger. | The man in the stand is called Mr Krüger.
+Jana bestellt eine Currywurst und ein Brötchen. | Jana orders a Currywurst and a bread roll.
+Herr Krüger gibt ihr die Wurst auf einem Pappteller. | Mr Krüger gives her the sausage on a paper plate.
+Die Soße ist rot und riecht gut. | The sauce is red and smells good.
+#
+Jana fragt: „Woher kommt die Currywurst?“ | Jana asks: “Where does Currywurst come from?”
+„Viele{viel|many} sagen: aus Berlin“, antwortet Herr Krüger. | “Lots of people say: from Berlin,” answers Mr Krüger.
+„1949 hatte hier in Berlin eine Frau einen Imbiss.“ | “In 1949 a woman had a snack stand here in Berlin.”
+„Sie hieß Herta Heuwer.“ | “Her name was Herta Heuwer.”
+„Sie hat eine neue Soße für die Wurst gemacht.“ | “She made a new sauce for the sausage.”
+#
+Jana isst langsam. | Jana eats slowly.
+Die Wurst ist heiß, und die Soße ist ein bisschen scharf. | The sausage is hot, and the sauce is a little spicy.
+Ein alter Mann und eine Mutter mit zwei Kindern essen auch. | An old man and a mother with two children are eating too.
+Der Zug fährt wieder über den Imbiss. | The train goes over the stand again.
+Herr Krüger fragt: „Schmeckt es?“ | Mr Krüger asks: “Is it good?”
+„Sehr gut! Ich bin neu in Berlin“, sagt Jana. | “Very good! I’m new in Berlin,” says Jana.
+„Dann kommen Sie morgen wieder“, sagt er und lacht. | “Then come back tomorrow,” he says, and laughs.
+Jana lacht auch. | Jana laughs too.
+Jetzt kennt sie in Berlin schon einen Menschen. | Now she already knows one person in Berlin.
+
+quiz: Wo steht der Imbiss? | Where is the snack stand? | *Unter der Bahn / Im Bahnhof / Neben einem Park
+quiz: Wer hatte 1949 einen Imbiss in Berlin? | Who had a snack stand in Berlin in 1949? | Herr Krüger / *Herta Heuwer / Ein alter Mann
+quiz: Wen kennt Jana am Ende in Berlin? | Who does Jana know in Berlin at the end? | Niemanden / *Herrn Krüger / Herta Heuwer

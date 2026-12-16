@@ -1,0 +1,1776 @@
+{
+ "schema": 1,
+ "id": "der-roboter-kellner",
+ "version": 1,
+ "title": {
+  "de": "Der Roboter-Kellner",
+  "en": "The robot waiter"
+ },
+ "level": "A1",
+ "tags": [
+  "technology",
+  "food",
+  "restaurant"
+ ],
+ "lex": {
+  "Brandt": {
+   "head": "Brandt",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Brandt, a surname",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Jonas": {
+   "head": "Jonas",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Jonas, a waiter",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Roboter": {
+   "head": "Roboter",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Roboter",
+   "forms": null,
+   "gloss": "robot",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Tablett": {
+   "head": "Tablett",
+   "art": "das",
+   "pos": "noun",
+   "plural": "Tabletts",
+   "forms": null,
+   "gloss": "tray",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Herr Brandt ist alt und wohnt allein.",
+    "en": "Mr Brandt is old and lives alone.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brandt",
+      "l": "Brandt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alt",
+      "l": "alt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wohnt",
+      "l": "wohnen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "allein",
+      "l": "allein"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jeden Mittwoch isst er in einem kleinen Restaurant.",
+    "en": "Every Wednesday he eats in a small restaurant.",
+    "t": [
+     {
+      "w": "Jeden",
+      "l": "jeder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mittwoch",
+      "l": "Mittwoch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einem",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleinen",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Restaurant",
+      "l": "Restaurant"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Heute kommt er um zwölf Uhr.",
+    "en": "Today he arrives at twelve o’clock.",
+    "t": [
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwölf",
+      "l": "zwölf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Im Restaurant arbeitet jetzt ein Roboter.",
+    "en": "A robot works in the restaurant now.",
+    "t": [
+     {
+      "w": "Im",
+      "l": "in",
+      "g": "in the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Restaurant",
+      "l": "Restaurant"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "arbeitet",
+      "l": "arbeiten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er bringt das Essen zu den Gästen.",
+    "en": "It brings the food to the guests.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bringt",
+      "l": "bringen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Essen",
+      "l": "Essen",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zu",
+      "l": "zu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Gästen",
+      "l": "Gast",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Der Roboter ist klein und hat drei Tabletts.",
+    "en": "The robot is small and has three trays.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "klein",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "drei",
+      "l": "drei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tabletts",
+      "l": "Tablett",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er fährt langsam durch das Restaurant und kennt alle Tische.",
+    "en": "It drives slowly through the restaurant and knows every table.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "durch",
+      "l": "durch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "das",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Restaurant",
+      "l": "Restaurant"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kennt",
+      "l": "kennen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "alle",
+      "l": "all"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tische",
+      "l": "Tisch",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Wenn ein Gast vor ihm steht, wartet er.",
+    "en": "When a guest is standing in front of it, it waits.",
+    "t": [
+     {
+      "w": "Wenn",
+      "l": "wenn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Gast",
+      "l": "Gast"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vor",
+      "l": "vor"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ihm",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "steht",
+      "l": "stehen"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wartet",
+      "l": "warten"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jonas ist Kellner.",
+    "en": "Jonas is a waiter.",
+    "t": [
+     {
+      "w": "Jonas",
+      "l": "Jonas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kellner",
+      "l": "Kellner",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er gibt dem Roboter die Nummer vom Tisch.",
+    "en": "He gives the robot the table number.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nummer",
+      "l": "Nummer"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vom",
+      "l": "von",
+      "g": "from the, of the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tisch",
+      "l": "Tisch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann fährt der Roboter zum Tisch.",
+    "en": "Then the robot drives to the table.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fährt",
+      "l": "fahren"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tisch",
+      "l": "Tisch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Herr Brandt bestellt einen Salat.",
+    "en": "Mr Brandt orders a salad.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brandt",
+      "l": "Brandt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bestellt",
+      "l": "bestellen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Salat",
+      "l": "Salat"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er bestellt immer Salat.",
+    "en": "He always orders salad.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bestellt",
+      "l": "bestellen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "immer",
+      "l": "immer"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Salat",
+      "l": "Salat"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Nach fünf Minuten kommt der Roboter.",
+    "en": "After five minutes the robot comes.",
+    "t": [
+     {
+      "w": "Nach",
+      "l": "nach"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fünf",
+      "l": "fünf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Minuten",
+      "l": "Minute",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Aber auf dem Tablett ist Fisch mit Kartoffeln.",
+    "en": "But on the tray there is fish with potatoes.",
+    "t": [
+     {
+      "w": "Aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tablett",
+      "l": "Tablett"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "mit",
+      "l": "mit"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kartoffeln",
+      "l": "Kartoffel",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Ich habe einen Salat bestellt“, sagt Herr Brandt.",
+    "en": "“I ordered a salad,” says Mr Brandt.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "habe",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Salat",
+      "l": "Salat"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bestellt",
+      "l": "bestellen"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brandt",
+      "l": "Brandt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jonas kommt schnell.",
+    "en": "Jonas comes quickly.",
+    "t": [
+     {
+      "w": "Jonas",
+      "l": "Jonas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schnell",
+      "l": "schnell"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Entschuldigung! Der Roboter hat einen Fehler gemacht.“",
+    "en": "“Sorry! The robot has made a mistake.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Entschuldigung",
+      "l": "Entschuldigung"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "einen",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fehler",
+      "l": "Fehler",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gemacht",
+      "l": "machen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Herr Brandt sieht den Fisch an. Der Fisch riecht gut.",
+    "en": "Mr Brandt looks at the fish. The fish smells good.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brandt",
+      "l": "Brandt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "ansehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "riecht",
+      "l": "riechen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Moment“, sagt er. „Heute esse ich den Fisch.“",
+    "en": "“Wait a moment,” he says. “Today I’ll have the fish.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Moment",
+      "l": "Moment"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "esse",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ich",
+      "l": "ich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Der Fisch ist sehr gut.",
+    "en": "The fish is very good.",
+    "t": [
+     {
+      "w": "Der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Meine Frau hat oft Fisch gekocht“, sagt er leise.",
+    "en": "“My wife often used to cook fish,” he says quietly.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Meine",
+      "l": "mein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "oft",
+      "l": "oft"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gekocht",
+      "l": "kochen"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "leise",
+      "l": "leise"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Jonas fragt: „Und nächsten Mittwoch? Salat?“",
+    "en": "Jonas asks: “And next Wednesday? Salad?”",
+    "t": [
+     {
+      "w": "Jonas",
+      "l": "Jonas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "fragt",
+      "l": "fragen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nächsten",
+      "l": "nächst"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Mittwoch",
+      "l": "Mittwoch"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Salat",
+      "l": "Salat"
+     },
+     {
+      "w": "?"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "„Nein, Fisch, bitte“, sagt Herr Brandt.",
+    "en": "“No, fish, please,” says Mr Brandt.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Nein",
+      "l": "nein"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Fisch",
+      "l": "Fisch"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bitte",
+      "l": "bitte"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brandt",
+      "l": "Brandt"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann sieht er den Roboter an und sagt: „Danke.“",
+    "en": "Then he looks at the robot and says: “Thank you.”",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "ansehen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Roboter",
+      "l": "Roboter",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "an",
+      "l": "an"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Danke",
+      "l": "Dank"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Was bestellt Herr Brandt immer?",
+   "en": "What does Mr Brandt always order?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "bestellt",
+     "l": "bestellen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Herr",
+     "l": "Herr"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Brandt",
+     "l": "Brandt"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "immer",
+     "l": "immer"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Einen Salat",
+    "Fisch",
+    "Kartoffeln"
+   ],
+   "a": 0
+  },
+  {
+   "de": "Was bringt der Roboter?",
+   "en": "What does the robot bring?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "bringt",
+     "l": "bringen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "der",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Roboter",
+     "l": "Roboter",
+     "pl": false
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Einen Salat",
+    "Fisch mit Kartoffeln",
+    "Einen Kaffee"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was möchte Herr Brandt nächsten Mittwoch essen?",
+   "en": "What does Mr Brandt want to eat next Wednesday?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "möchte",
+     "l": "mögen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Herr",
+     "l": "Herr"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Brandt",
+     "l": "Brandt"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "nächsten",
+     "l": "nächst"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Mittwoch",
+     "l": "Mittwoch"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "essen",
+     "l": "essen"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Salat",
+    "Fisch",
+    "Nichts"
+   ],
+   "a": 1
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/der-roboter-kellner.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3288
+   ],
+   [
+    3288,
+    7200
+   ],
+   [
+    7200,
+    9984
+   ],
+   [
+    9984,
+    13680
+   ],
+   [
+    13680,
+    16872
+   ],
+   [
+    16872,
+    20832
+   ],
+   [
+    20832,
+    25344
+   ],
+   [
+    25344,
+    28848
+   ],
+   [
+    28848,
+    31224
+   ],
+   [
+    31224,
+    34584
+   ],
+   [
+    34584,
+    37440
+   ],
+   [
+    37440,
+    40560
+   ],
+   [
+    40560,
+    43248
+   ],
+   [
+    43248,
+    46872
+   ],
+   [
+    46872,
+    50496
+   ],
+   [
+    50496,
+    54720
+   ],
+   [
+    54720,
+    56976
+   ],
+   [
+    56976,
+    61968
+   ],
+   [
+    61968,
+    66816
+   ],
+   [
+    66816,
+    71520
+   ],
+   [
+    71520,
+    74064
+   ],
+   [
+    74064,
+    78480
+   ],
+   [
+    78480,
+    83520
+   ],
+   [
+    83520,
+    87528
+   ],
+   [
+    87528,
+    91728
+   ]
+  ]
+ }
+}

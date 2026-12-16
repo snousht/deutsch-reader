@@ -1,0 +1,1727 @@
+{
+ "schema": 1,
+ "id": "die-brezel",
+ "version": 1,
+ "title": {
+  "de": "Die Brezel",
+  "en": "The pretzel"
+ },
+ "level": "A1",
+ "tags": [
+  "food",
+  "Bavaria",
+  "work"
+ ],
+ "lex": {
+  "Lukas": {
+   "head": "Lukas",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Lukas, a name",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Huber": {
+   "head": "Huber",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Huber, a surname",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Bayern": {
+   "head": "Bayern",
+   "art": null,
+   "pos": "name",
+   "plural": null,
+   "forms": null,
+   "gloss": "Bayern, Bavaria, a state in south Germany",
+   "cefr": null,
+   "kind": "name"
+  },
+  "Brezel": {
+   "head": "Brezel",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Brezeln",
+   "forms": null,
+   "gloss": "pretzel",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Teig": {
+   "head": "Teig",
+   "art": "der",
+   "pos": "noun",
+   "plural": "Teige",
+   "forms": null,
+   "gloss": "dough",
+   "cefr": null,
+   "kind": "new"
+  },
+  "Rolle": {
+   "head": "Rolle",
+   "art": "die",
+   "pos": "noun",
+   "plural": "Rollen",
+   "forms": null,
+   "gloss": "roll (a long, thin shape)",
+   "cefr": null,
+   "kind": "new"
+  },
+  "schief": {
+   "head": "schief",
+   "art": null,
+   "pos": "adj",
+   "plural": null,
+   "forms": null,
+   "gloss": "crooked",
+   "cefr": null,
+   "kind": "new"
+  }
+ },
+ "paragraphs": [
+  [
+   {
+    "de": "Es ist vier Uhr am Morgen.",
+    "en": "It is four o’clock in the morning.",
+    "t": [
+     {
+      "w": "Es",
+      "l": "es"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "vier",
+      "l": "vier"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "am",
+      "l": "an",
+      "g": "at the, by the, on the"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Morgen",
+      "l": "Morgen",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die kleine Stadt in Bayern schläft noch.",
+    "en": "The little town in Bavaria is still asleep.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kleine",
+      "l": "klein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Stadt",
+      "l": "Stadt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bayern",
+      "l": "Bayern"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schläft",
+      "l": "schlafen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Nur in der Bäckerei ist schon Licht.",
+    "en": "Only in the bakery is there a light on already.",
+    "t": [
+     {
+      "w": "Nur",
+      "l": "nur"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "der",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bäckerei",
+      "l": "Bäckerei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schon",
+      "l": "schon"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Licht",
+      "l": "Licht"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lukas ist neunzehn und neu hier.",
+    "en": "Lukas is nineteen and new here.",
+    "t": [
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neunzehn",
+      "l": "neunzehn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neu",
+      "l": "neu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hier",
+      "l": "hier"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er will Bäcker werden.",
+    "en": "He wants to become a baker.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "will",
+      "l": "wollen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bäcker",
+      "l": "Bäcker",
+      "pl": false
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "werden",
+      "l": "werden"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Herr Huber ist schon dreißig Jahre Bäcker.",
+    "en": "Mr Huber has been a baker for thirty years.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Huber",
+      "l": "Huber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schon",
+      "l": "schon"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dreißig",
+      "l": "dreißig"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Jahre",
+      "l": "Jahr",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bäcker",
+      "l": "Bäcker",
+      "pl": false
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Heute machen sie Brezeln.",
+    "en": "Today they are making pretzels.",
+    "t": [
+     {
+      "w": "Heute",
+      "l": "heute"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "machen",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezeln",
+      "l": "Brezel",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Huber gibt Lukas den Teig.",
+    "en": "Mr Huber gives Lukas the dough.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Huber",
+      "l": "Huber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gibt",
+      "l": "geben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "den",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Teig",
+      "l": "Teig"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Mach eine lange Rolle“, sagt er.",
+    "en": "“Make a long roll,” he says.",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Mach",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lange",
+      "l": "lange"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Rolle",
+      "l": "Rolle"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Lukas macht die Rolle.",
+    "en": "Lukas makes the roll.",
+    "t": [
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Rolle",
+      "l": "Rolle"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Dann legt er die Enden über Kreuz.",
+    "en": "Then he crosses the ends over each other.",
+    "t": [
+     {
+      "w": "Dann",
+      "l": "dann"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "legt",
+      "l": "legen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Enden",
+      "l": "Ende",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "über",
+      "l": "über"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Kreuz",
+      "l": "ankreuzen"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Die erste Brezel ist schief.",
+    "en": "The first pretzel is crooked.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "erste",
+      "l": "erste"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezel",
+      "l": "Brezel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schief",
+      "l": "schief"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die zweite Brezel ist zu klein.",
+    "en": "The second pretzel is too small.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zweite",
+      "l": "zweite"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezel",
+      "l": "Brezel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zu",
+      "l": "zu"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "klein",
+      "l": "klein"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Herr Huber lacht nicht.",
+    "en": "Mr Huber doesn’t laugh.",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Huber",
+      "l": "Huber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "lacht",
+      "l": "lachen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nicht",
+      "l": "nicht"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Er macht langsam eine Brezel, und Lukas sieht zu.",
+    "en": "He slowly makes a pretzel, and Lukas watches.",
+    "t": [
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "langsam",
+      "l": "langsam"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezel",
+      "l": "Brezel"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sieht",
+      "l": "sehen",
+      "g": "watches; zusehen = to watch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zu",
+      "l": "zu"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "„Langsam“, sagt er. „Die Hände müssen ruhig sein.“",
+    "en": "“Slowly,” he says. “Your hands must be calm.”",
+    "t": [
+     {
+      "w": "„"
+     },
+     {
+      "w": "Langsam",
+      "l": "langsam"
+     },
+     {
+      "w": "“"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Hände",
+      "l": "Hand",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "müssen",
+      "l": "müssen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ruhig",
+      "l": "ruhig"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sein",
+      "l": "sein"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Lukas nimmt wieder Teig und macht noch eine Brezel und noch eine.",
+    "en": "Lukas takes more dough and makes another pretzel, and another.",
+    "t": [
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nimmt",
+      "l": "nehmen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wieder",
+      "l": "wieder"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Teig",
+      "l": "Teig"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "macht",
+      "l": "machen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezel",
+      "l": "Brezel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "noch",
+      "l": "noch"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Brezel Nummer zehn ist schön.",
+    "en": "Pretzel number ten is beautiful.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezel",
+      "l": "Brezel"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Nummer",
+      "l": "Nummer"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zehn",
+      "l": "zehn"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "schön",
+      "l": "schön"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "de": "Um sechs Uhr kommt eine Frau in die Bäckerei.",
+    "en": "At six o’clock a woman comes into the bakery.",
+    "t": [
+     {
+      "w": "Um",
+      "l": "um"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sechs",
+      "l": "sechs"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Uhr",
+      "l": "Uhr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kommt",
+      "l": "kommen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "in",
+      "l": "in"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Bäckerei",
+      "l": "Bäckerei"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Brezeln liegen jetzt auf dem Tisch.",
+    "en": "The pretzels are lying on the table now.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezeln",
+      "l": "Brezel",
+      "pl": true
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "liegen",
+      "l": "liegen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "jetzt",
+      "l": "jetzt"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "auf",
+      "l": "auf"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "dem",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Tisch",
+      "l": "Tisch"
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Die Frau kauft zwei Brezeln.",
+    "en": "The woman buys two pretzels.",
+    "t": [
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Frau",
+      "l": "Frau"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "kauft",
+      "l": "kaufen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "zwei",
+      "l": "zwei"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Brezeln",
+      "l": "Brezel",
+      "pl": true
+     },
+     {
+      "w": "."
+     }
+    ]
+   },
+   {
+    "de": "Sie isst gleich eine und sagt: „Sehr gut!“",
+    "en": "She eats one straight away and says: “Very good!”",
+    "t": [
+     {
+      "w": "Sie",
+      "l": "sie"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "isst",
+      "l": "essen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gleich",
+      "l": "gleich"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "eine",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "und",
+      "l": "und"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Sehr",
+      "l": "sehr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gut",
+      "l": "gut"
+     },
+     {
+      "w": "!"
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Herr Huber sagt: „Die hat Lukas gemacht. Er ist neu.“",
+    "en": "Mr Huber says: “Lukas made that one. He’s new.”",
+    "t": [
+     {
+      "w": "Herr",
+      "l": "Herr"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Huber",
+      "l": "Huber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": ":"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "„"
+     },
+     {
+      "w": "Die",
+      "l": "der"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "hat",
+      "l": "haben"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "gemacht",
+      "l": "machen"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "Er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ist",
+      "l": "sein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "neu",
+      "l": "neu"
+     },
+     {
+      "w": "."
+     },
+     {
+      "w": "“"
+     }
+    ]
+   },
+   {
+    "de": "Lukas sagt nichts, aber er wird ein bisschen rot.",
+    "en": "Lukas says nothing, but he goes a little red.",
+    "t": [
+     {
+      "w": "Lukas",
+      "l": "Lukas"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "sagt",
+      "l": "sagen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "nichts",
+      "l": "nichts"
+     },
+     {
+      "w": ","
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "aber",
+      "l": "aber"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "er",
+      "l": "er"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "wird",
+      "l": "werden"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "ein",
+      "l": "ein"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "bisschen",
+      "l": "bisschen"
+     },
+     {
+      "w": " "
+     },
+     {
+      "w": "rot",
+      "l": "rot"
+     },
+     {
+      "w": "."
+     }
+    ]
+   }
+  ]
+ ],
+ "quiz": [
+  {
+   "de": "Wann kommt die Frau in die Bäckerei?",
+   "en": "When does the woman come into the bakery?",
+   "t": [
+    {
+     "w": "Wann",
+     "l": "wann"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "kommt",
+     "l": "kommen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "die",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Frau",
+     "l": "Frau"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "in",
+     "l": "in"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "die",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Bäckerei",
+     "l": "Bäckerei"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Um vier Uhr",
+    "Um sechs Uhr",
+    "Um acht Uhr"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Was sagt Herr Huber zu Lukas?",
+   "en": "What does Mr Huber say to Lukas?",
+   "t": [
+    {
+     "w": "Was",
+     "l": "was"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "sagt",
+     "l": "sagen"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Herr",
+     "l": "Herr"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Huber",
+     "l": "Huber"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "zu",
+     "l": "zu"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Lukas",
+     "l": "Lukas"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Schnell",
+    "Langsam",
+    "Nein"
+   ],
+   "a": 1
+  },
+  {
+   "de": "Wer hat die Brezel für die Frau gemacht?",
+   "en": "Who made the pretzel for the woman?",
+   "t": [
+    {
+     "w": "Wer",
+     "l": "wer"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "hat",
+     "l": "haben"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "die",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Brezel",
+     "l": "Brezel"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "für",
+     "l": "für"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "die",
+     "l": "der"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "Frau",
+     "l": "Frau"
+    },
+    {
+     "w": " "
+    },
+    {
+     "w": "gemacht",
+     "l": "machen"
+    },
+    {
+     "w": "?"
+    }
+   ],
+   "opts": [
+    "Lukas",
+    "Herr Huber",
+    "Die Frau"
+   ],
+   "a": 0
+  }
+ ],
+ "audio": {
+  "url": "assets/audio/die-brezel.mp3",
+  "voice": "de-DE-KatjaNeural",
+  "timings": [
+   [
+    0,
+    3024
+   ],
+   [
+    3024,
+    6240
+   ],
+   [
+    6240,
+    9432
+   ],
+   [
+    9432,
+    13032
+   ],
+   [
+    13032,
+    15360
+   ],
+   [
+    15360,
+    18912
+   ],
+   [
+    18912,
+    21576
+   ],
+   [
+    21576,
+    24768
+   ],
+   [
+    24768,
+    27840
+   ],
+   [
+    27840,
+    30168
+   ],
+   [
+    30168,
+    33312
+   ],
+   [
+    33312,
+    36168
+   ],
+   [
+    36168,
+    39264
+   ],
+   [
+    39264,
+    41640
+   ],
+   [
+    41640,
+    46104
+   ],
+   [
+    46104,
+    51360
+   ],
+   [
+    51360,
+    56280
+   ],
+   [
+    56280,
+    59304
+   ],
+   [
+    59304,
+    63192
+   ],
+   [
+    63192,
+    66432
+   ],
+   [
+    66432,
+    69480
+   ],
+   [
+    69480,
+    73320
+   ],
+   [
+    73320,
+    78984
+   ],
+   [
+    78984,
+    83496
+   ]
+  ]
+ }
+}

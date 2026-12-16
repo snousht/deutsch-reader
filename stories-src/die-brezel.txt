@@ -1,0 +1,44 @@
+id: die-brezel
+title: Die Brezel | The pretzel
+level: A1
+tags: food, Bavaria, work
+new: Brezel = die | Brezeln | pretzel
+new: Teig = der | Teige | dough
+new: Rolle = die | Rollen | roll (a long, thin shape)
+new: schief = adj | | crooked
+name: Lukas = Lukas, a name
+name: Huber = Huber, a surname
+name: Bayern = Bayern, Bavaria, a state in south Germany
+
+#
+Es ist vier Uhr am Morgen. | It is four o’clock in the morning.
+Die kleine Stadt in Bayern schläft noch. | The little town in Bavaria is still asleep.
+Nur in der Bäckerei ist schon Licht. | Only in the bakery is there a light on already.
+Lukas ist neunzehn und neu hier. | Lukas is nineteen and new here.
+Er will Bäcker werden. | He wants to become a baker.
+#
+Herr Huber ist schon dreißig Jahre Bäcker. | Mr Huber has been a baker for thirty years.
+Heute machen sie Brezeln. | Today they are making pretzels.
+Herr Huber gibt Lukas den Teig. | Mr Huber gives Lukas the dough.
+„Mach eine lange Rolle“, sagt er. | “Make a long roll,” he says.
+Lukas macht die Rolle. | Lukas makes the roll.
+Dann legt er die Enden über Kreuz. | Then he crosses the ends over each other.
+#
+Die erste Brezel ist schief. | The first pretzel is crooked.
+Die zweite Brezel ist zu klein. | The second pretzel is too small.
+Herr Huber lacht nicht. | Mr Huber doesn’t laugh.
+Er macht langsam eine Brezel, und Lukas sieht{sehen|watches; zusehen = to watch} zu. | He slowly makes a pretzel, and Lukas watches.
+„Langsam“, sagt er. „Die Hände müssen ruhig sein.“ | “Slowly,” he says. “Your hands must be calm.”
+Lukas nimmt wieder Teig und macht noch eine Brezel und noch eine. | Lukas takes more dough and makes another pretzel, and another.
+Die Brezel Nummer zehn ist schön. | Pretzel number ten is beautiful.
+#
+Um sechs Uhr kommt eine Frau in die Bäckerei. | At six o’clock a woman comes into the bakery.
+Die Brezeln liegen jetzt auf dem Tisch. | The pretzels are lying on the table now.
+Die Frau kauft zwei Brezeln. | The woman buys two pretzels.
+Sie isst gleich eine und sagt: „Sehr gut!“ | She eats one straight away and says: “Very good!”
+Herr Huber sagt: „Die hat Lukas gemacht. Er ist neu.“ | Mr Huber says: “Lukas made that one. He’s new.”
+Lukas sagt nichts, aber er wird ein bisschen rot. | Lukas says nothing, but he goes a little red.
+
+quiz: Wann kommt die Frau in die Bäckerei? | When does the woman come into the bakery? | Um vier Uhr / *Um sechs Uhr / Um acht Uhr
+quiz: Was sagt Herr Huber zu Lukas? | What does Mr Huber say to Lukas? | Schnell / *Langsam / Nein
+quiz: Wer hat die Brezel für die Frau gemacht? | Who made the pretzel for the woman? | *Lukas / Herr Huber / Die Frau
