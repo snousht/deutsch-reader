@@ -145,6 +145,8 @@ void main() {
       final lex = sampleLexicon();
       expect(lex.lemmas.length, greaterThan(50));
       expect(lex['fahren']!.forms, 'fährt · fuhr · ist gefahren');
+      expect(lex['Leute']!.pluralOnly, isTrue, reason: 'die Leute is plural, coloured as a plural');
+      expect(lex['Frau']!.pluralOnly, isFalse);
       for (final l in lex.lemmas.values) {
         if (l.pos == 'noun') expect(l.art, isNotNull, reason: '${l.id} has no article');
       }

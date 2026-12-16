@@ -42,7 +42,7 @@ class WordCard extends StatelessWidget {
     final ink = Theme.of(context).colorScheme.onSurface;
     final e = word.lemma;
     final genders = context.genders;
-    final headColour = genders.forArticle(e.art) ?? ink;
+    final headColour = genders.forArticle(e.art, isPlural: e.pluralOnly) ?? ink;
     final sub = e.subline;
     final labels = [
       if (e.isName) 'Name' else if (e.isNew) 'New word' else if (e.cefr != null) e.cefr!,

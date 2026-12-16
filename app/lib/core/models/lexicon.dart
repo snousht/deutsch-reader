@@ -55,6 +55,11 @@ class Lemma {
 
   bool get hasPlural => plural != null && plural!.isNotEmpty && plural != 'no plural';
 
+  /// A plural-only noun (die Leute, die Eltern): the word list gives art "die", no plural and
+  /// "(plural only)" in the gloss. Coloured as a plural, not as a feminine noun.
+  bool get pluralOnly =>
+      isNoun && art == 'die' && (plural == null || plural!.isEmpty) && gloss.contains('plural only');
+
   /// "das U-Boot" for a noun, the bare head otherwise.
   String get display => art == null ? head : '$art $head';
 

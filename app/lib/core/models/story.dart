@@ -189,6 +189,7 @@ class Story {
 
   /// A noun form that matches the plural (or the dative plural, plural + n) and not the singular.
   static bool _looksPlural(String w, Lemma e) {
+    if (e.pluralOnly) return true;
     if (!e.isNoun || !e.hasPlural || w == e.head) return false;
     final p = e.plural!;
     return w == p || w == '${p}n';
