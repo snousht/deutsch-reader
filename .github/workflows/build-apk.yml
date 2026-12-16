@@ -1,0 +1,75 @@
+name: Build APK
+
+# Builds the app on GitHub, because Smart App Control blocks Flutter's dartvm.exe on the dev PC.
+# The finished APK is force-pushed to a branch (one commit, replaced each time) so it can be
+# fetched with plain git:
+#   main         -> apk            git fetch origin apk && git show FETCH_HEAD:deutsch.apk > deutsch.apk
+#   wip/<topic>  -> apk-wip/<topic> (for the emulator check before merging)
+#                  scripts/apk-fetch.sh wip/<topic> deutsch.apk
+# BUILT_FROM.txt on the same branch names the commit the APK was built from.
+#
+# To save Actions minutes, this runs only after the Test workflow passes on a push to main or
+# wip/**, and it doesn't re-run analyze or the tests. A red push gets no APK. Because it is
+# triggered by workflow_run, GitHub uses this file as it is on main; edit it on a branch and
+# merge before the change takes effect. workflow_dispatch builds any branch on demand.
+
+on:
+  workflow_run:
+    workflows: [Test]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  # One build per branch; a newer build for the same branch cancels the one in progress.
+  group: build-apk-${{ github.event.workflow_run.head_branch || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       (github.event.workflow_run.head_branch == 'main' ||
+        startsWith(github.event.workflow_run.head_branch, 'wip/')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SRC_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      SRC_BRANCH: ${{ github.event.workflow_run.head_branch || github.ref_name }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SRC_SHA }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.0
+          cache: true
+      - run: flutter pub get
+      - run: flutter build apk --release --target-platform android-arm64,android-x64
+      - name: Publish the APK branch
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$SRC_BRANCH" = main ]; then target=apk; else target="apk-$SRC_BRANCH"; fi
+          mkdir /tmp/out && cp build/app/outputs/flutter-apk/app-release.apk /tmp/out/deutsch.apk
+          cd /tmp/out
+          printf 'Built from %s\n' "$SRC_SHA" > BUILT_FROM.txt
+          git init -q -b apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "APK from ${SRC_SHA::7} on $SRC_BRANCH"
+          git push -f "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "apk:refs/heads/$target"
+          echo "Published to $target"
